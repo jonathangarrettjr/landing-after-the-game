@@ -12,7 +12,7 @@ A two-minute trip back to the Jacksonville Landing, built and animated in Blende
 
 This began as a personal nostalgia project: my friends and I attended the Georgia–Florida rivalry weekend for more than fifteen years, and the Landing was where we returned after the game. It also became an experiment in how far ChatGPT 6.3 Astra in Persistent mode could take a local Blender project on an RTX 3080. The full original turn took 133 hours, 37 minutes and 25.557 seconds from start to finish, including rendering and waits. Logged camera render jobs took about 89 hours 47 minutes across retained and superseded passes; the retained final-camera batch took about 41 hours 15 minutes. The handoff occupied approximately 694 GB on disk (936.28 GB in logical file lengths). These are measured project totals, not a universal hardware requirement, active coding time, or a quota/cost estimate. The making-of explains why later refinements extended the run, and why I recommend a clear scope lock and a stopping point.
 
-The place and event are historically researched; the scene, fictional crowd and band, lighting, and original score are reconstructions rather than archival footage. No school, venue, band, or tool-provider endorsement is implied.
+The place and event are historically researched; the scene, fictional crowd and band, lighting, and original score are reconstructions. No school, venue, band, or tool-provider endorsement is implied.
 
 [![Looking down from the upper gallery at the crowd, the red stage canopy and the blue bridge.](gallery/03_The_Balcony.jpg)](gallery/03_The_Balcony.jpg)
 
