@@ -1,0 +1,2249 @@
+{
+  "persons": 1121,
+  "frame_pose_tests": 98281,
+  "body_vertex_tests": 1043064696,
+  "scored_kick": {
+    "period": 3072,
+    "closure_m": 3.5762786865234375e-07,
+    "body_period": 96,
+    "body_closure_m": 3.5762786865234375e-07
+  },
+  "matched": 724,
+  "joined_pose_count": 63788,
+  "peak_gap_mm": 0.000722,
+  "sock_pairs": 643,
+  "ankle_tests": 111452,
+  "min_denim_tuck_mm": 34.801,
+  "gap_flags": 0,
+  "caps": 276,
+  "ear_pairs": 138,
+  "cap_pose_count": 24401,
+  "peak_cap_drift_mm": 1.073346,
+  "stud_pose_count": 23588,
+  "minimum_ear_contact_mm": 1.0844,
+  "alignment": {
+    "eye_pairs": 98281,
+    "max_pupil_offset_mm": 1.98866,
+    "eye_to_corner_mm": [
+      12.40324,
+      17.92966
+    ],
+    "max_eye_to_corner_variation_mm": 0.19829,
+    "interocular_mm": [
+      50.96908,
+      67.8476
+    ],
+    "skirts": 90,
+    "skirt_poses": 7180,
+    "smallest_skirt_motion_mm": 0.27014,
+    "max_skirt_wrap_mm": 1.7e-05,
+    "method": "Follow each pair of eyes relative to landmarks at the outer corners, including the return to the start of the cycle. Measure skirt hem motion relative to the first pose in local space, then compare the start and return positions. Eye offsets are geometric distances. They do not describe gaze direction."
+  },
+  "face_motion": {
+    "method": "For each person, compare the span of each 3D dimension to that person's median over one cycle, including the closing sample. Take the maximum and 95th percentile across people. Height over width uses the two distances measured at the same time.",
+    "units": "Dimensions in metres except the dimensionless ratio. Ranges are percentages of each person's own median, calculated from cycle records rounded to six decimals. The peak actor is the one with the largest relative range, for each measurement.",
+    "limits": "Whole frames. Jaw movement and other expressions can change height. The test measures motion, not the aesthetic proportions of the rest shape or changes from the lens and viewing angle.",
+    "visitors_and_staff": {
+      "people": 1116,
+      "poses": 96596,
+      "crown_to_chin": {
+        "p95_percent": 1.19171,
+        "peak_percent": 1.57936,
+        "peak_actor": "Fan  265 • Cheer",
+        "peak_low": 0.243958,
+        "peak_high": 0.247819,
+        "peak_median": 0.244466
+      },
+      "cheek_width": {
+        "p95_percent": 0.33506,
+        "peak_percent": 1.2405,
+        "peak_actor": "Fan  082 • Watch",
+        "peak_low": 0.141216,
+        "peak_high": 0.142985,
+        "peak_median": 0.142604
+      },
+      "nose_to_back": {
+        "p95_percent": 0.44058,
+        "peak_percent": 1.19091,
+        "peak_actor": "Fan  082 • Watch",
+        "peak_low": 0.221513,
+        "peak_high": 0.224176,
+        "peak_median": 0.223611
+      },
+      "outer_eye_distance": {
+        "p95_percent": 0.33431,
+        "peak_percent": 1.23999,
+        "peak_actor": "Fan  082 • Watch",
+        "peak_low": 0.086968,
+        "peak_high": 0.088057,
+        "peak_median": 0.087823
+      },
+      "height_over_width": {
+        "p95_percent": 1.1975,
+        "peak_percent": 1.61002,
+        "peak_actor": "Fan  265 • Cheer",
+        "peak_low": 1.66809,
+        "peak_high": 1.695013,
+        "peak_median": 1.672218
+      }
+    },
+    "musicians": {
+      "people": 5,
+      "poses": 1685,
+      "crown_to_chin": {
+        "p95_percent": 3.25642,
+        "peak_percent": 3.25642,
+        "peak_actor": "Live • Vocal",
+        "peak_low": 0.212009,
+        "peak_high": 0.218995,
+        "peak_median": 0.21453
+      },
+      "cheek_width": {
+        "p95_percent": 0.00075,
+        "peak_percent": 0.00075,
+        "peak_actor": "Live • Bass",
+        "peak_low": 0.13267,
+        "peak_high": 0.132671,
+        "peak_median": 0.13267
+      },
+      "nose_to_back": {
+        "p95_percent": 0.00605,
+        "peak_percent": 0.00605,
+        "peak_actor": "Live • Vocal",
+        "peak_low": 0.198441,
+        "peak_high": 0.198453,
+        "peak_median": 0.198447
+      },
+      "outer_eye_distance": {
+        "p95_percent": 0.0,
+        "peak_percent": 0.0,
+        "peak_actor": "Live • Drums",
+        "peak_low": 0.088347,
+        "peak_high": 0.088347,
+        "peak_median": 0.088347
+      },
+      "height_over_width": {
+        "p95_percent": 3.25631,
+        "peak_percent": 3.25631,
+        "peak_actor": "Live • Vocal",
+        "peak_low": 1.612737,
+        "peak_high": 1.665877,
+        "peak_median": 1.631908
+      }
+    }
+  },
+  "where": "These tests describe the editable edition. The final cut uses the earlier exterior takes through frame 1248, a reverse view filmed earlier at 1897 through 2040 and new footage for the atrium, the balcony and the continuous approach to the band. The exchange files preserve the separate studio belt motion.",
+  "pose_tests_include_closing_samples": true,
+  "geometry_check": {
+    "unique_meshes": 1730,
+    "people": 1121,
+    "shape_keys": 14374,
+    "vertices_checked": 160779538,
+    "indexed_arm_offsets": 9878,
+    "live_phrase_controls": 2,
+    "live_head_controls": 724
+  },
+  "raw_corrective_mesh_flags": 16,
+  "moving_sleeve_panels": {
+    "garments_checked": 232,
+    "edge_warnings": 415,
+    "panels_checked": 430,
+    "panel_samples": 86630,
+    "affected_people": 229,
+    "shaped_sleeves": 424,
+    "adjusted_sleeve_samples": 85176,
+    "crossings": 0,
+    "subdivisions": 4,
+    "smallest_triangle_area_m2": 4.271370471542468e-06,
+    "largest_edge_change_mm_per_frame": 36.54296875,
+    "method": "Trace every reshaped shoulder and each sleeve edge marked for review on the keyed mesh. Include armhole seams on adjusted shoulders. At quarter frames, check the area of the nearby triangles and look for intersections with non-adjacent triangles of the sleeve. This measures the moving panels. It excludes internal returns on other sleeves and contact between wearers.",
+    "inside_fold": {
+      "sleeves": 1600,
+      "subdivisions": 4,
+      "samples": 545176,
+      "crossings": 0,
+      "method": "Follow the two folded rows inside each short sleeve worn by spectators and staff. Check them against the outside of the sleeve and against each other. Exclude adjacent triangles and the polygon that closes the opening."
+    }
+  },
+  "raw_corrective_edges": 408,
+  "interpretation": "The shape-key scan marked edges on the leg panels and knit of 16 walkers. The stored keys compensate for bone transforms. The moving mesh was checked separately after skinning, at quarter-frame intervals including the entrance steps. No evaluated leg edge met the same stretch threshold. The separate moving sleeve panel report covers upper garments.",
+  "evaluated_knit": {
+    "frames": 6177,
+    "ankles": 9698,
+    "max_edge_change_mm": 27.2533,
+    "flagged": 0,
+    "lining_misses": 0
+  },
+  "knit_wearers_with_rigs": 17,
+  "full_leg_checks": 20,
+  "leg_edge_samples": 18185148,
+  "edge_warning_rule": "More than 40 mm longer than its median, more than 1.55 times that median and longer than 76 mm.",
+  "limits": "These are samples. They can catch disconnects and extreme distortion, but cannot rule out all clothing collisions or animation flaws.",
+  "near_zero_area_flags": 0,
+  "riders": 6,
+  "escalator_foot_samples": 6492,
+  "largest_measured_escalator_slip_mm": 0.0068,
+  "surface_checks": "Sampled vertices in both directions after a GLB round trip. Units in metres.",
+  "portable_examples": {
+    "Florida": {
+      "file": "Florida Walk.glb",
+      "units": "metres",
+      "bones": 15,
+      "blender_vertices": 68463,
+      "roundtrip_vertices": 77216,
+      "frames": 73,
+      "max_distance": 3.1953870802681195e-06,
+      "lobe_point_inset_mm": 1.1662,
+      "peak_cap_radial_change_mm": null,
+      "binary_playback": {
+        "file": "Florida Walk.glb",
+        "sha256": "657b4354bfa4fe7029acee53e3bc77860765519c69e250f1a67675ccb16797f6",
+        "skin_joints": 15,
+        "colors": 6,
+        "vertices": 77216,
+        "edges": 161506,
+        "count": 72,
+        "frames": 73,
+        "subdivisions": 4,
+        "in_between": 216,
+        "maximum_edge_m": 0.3063929214982672,
+        "maximum_motion_m": 0.07570605836502492,
+        "closure_m": 9.711980586413205e-08,
+        "distance_from_linear_m": 0.0023287488558068167,
+        "excess_length_m": 6.06038446121001e-05,
+        "source_distance_m": 3.0817849182695017e-06,
+        "landmarks": {
+          "samples": 289,
+          "ranges": {
+            "crown_chin_m": [
+              0.19255759733742608,
+              0.19415686324404444
+            ],
+            "cheek_width_m": [
+              0.1209505173391299,
+              0.12095058837509068
+            ],
+            "nose_depth_m": [
+              0.17518866456513504,
+              0.17518876629673033
+            ],
+            "outer_eye_m": [
+              0.07479307217041278,
+              0.07479312122374944
+            ],
+            "aspect": [
+              1.592035439352753,
+              1.6052584972165458
+            ],
+            "scalp_gap_m": [
+              0.01938581586107448,
+              0.019386384498839303
+            ]
+          },
+          "cap_drift_m": null,
+          "lobe_inside_stud_m": {
+            "L": 0.001166248825452616,
+            "R": 0.0011662755016118604
+          }
+        }
+      }
+    },
+    "Georgia": {
+      "file": "Georgia Walk.glb",
+      "units": "metres",
+      "bones": 15,
+      "blender_vertices": 27101,
+      "roundtrip_vertices": 30388,
+      "frames": 76,
+      "max_distance": 6.4307446336897556e-06,
+      "lobe_point_inset_mm": null,
+      "peak_cap_radial_change_mm": 0.002824,
+      "binary_playback": {
+        "file": "Georgia Walk.glb",
+        "sha256": "0aa1f364ef28511ac734d31e8ce3637a0ba326894530902601742e27809d6813",
+        "skin_joints": 15,
+        "colors": 9,
+        "vertices": 30388,
+        "edges": 72818,
+        "count": 75,
+        "frames": 76,
+        "subdivisions": 4,
+        "in_between": 225,
+        "maximum_edge_m": 0.3514076495432538,
+        "maximum_motion_m": 0.08665415247296138,
+        "closure_m": 6.823308718040266e-08,
+        "distance_from_linear_m": 0.0021257967459565557,
+        "excess_length_m": 6.141419197282921e-05,
+        "source_distance_m": 5.240587632382219e-06,
+        "landmarks": {
+          "samples": 301,
+          "ranges": {
+            "crown_chin_m": [
+              0.23037592621863442,
+              0.23238904615085001
+            ],
+            "cheek_width_m": [
+              0.14023202545772945,
+              0.14023210070135034
+            ],
+            "nose_depth_m": [
+              0.22582690399726885,
+              0.22582704853347182
+            ],
+            "outer_eye_m": [
+              0.08921471336086377,
+              0.08921477622795185
+            ],
+            "aspect": [
+              1.6428191005869526,
+              1.6571748352973799
+            ],
+            "scalp_gap_m": [
+              0.010656802900309549,
+              0.010657469571321515
+            ]
+          },
+          "cap_drift_m": 2.817126111415158e-07,
+          "lobe_inside_stud_m": {}
+        }
+      }
+    }
+  },
+  "independent_walk_reader": "Directly read each GLB buffer, including the morph deltas and the joint palette. Resolve UV splits against the rest pose and follow the same points at 96 samples per second. At the encoded samples, compare positions in both directions against the Blender source. Excess length is the largest increase over both neighbouring key poses of an individual mesh edge during interpolation. See scripts/walk_reader.py.",
+  "jeans": {
+    "film": {
+      "people": 643,
+      "poses": 220332,
+      "subdivisions": 4,
+      "contacts_checked": 1321992,
+      "knit_checked": 440664,
+      "widest_increase_mm": 2.2879,
+      "largest_angle_deg": 15.5838,
+      "minimum_tuck_mm": 34.8,
+      "conflicts": 0
+    },
+    "studio": {
+      "people": 2,
+      "poses": 588,
+      "subdivisions": 4,
+      "contacts_checked": 3528,
+      "knit_checked": 1176,
+      "widest_increase_mm": 2.0431,
+      "largest_angle_deg": 15.4485,
+      "minimum_tuck_mm": 39.3952,
+      "conflicts": 0
+    },
+    "method": "Follow each pair of sections from upper calf to trouser hem. Compare the distance between opposing vertices with earlier widths on the way down. The angle measures the largest turn in a lengthwise line. Check the two shins, the two shoes, each sock against the inside of the jeans and each hem against the opposite shoe. The knit check separately tests for contact inside the shoe and measures how far the sock extends under the hem. The jeans may lie against the same-side shoe."
+  },
+  "wardrobe": {
+    "principals": 45,
+    "poses": 3625,
+    "supporting_people": 1076,
+    "supporting_poses": 93535,
+    "total_poses": 97160,
+    "supporting_groups": {
+      "Phone": 126,
+      "Drink": 182,
+      "Chat": 225,
+      "Lean": 40,
+      "Watch": 206,
+      "Cheer": 130,
+      "Dance": 83,
+      "Clap": 39,
+      "Sit": 45
+    },
+    "extra_surfaces": "On the 1,116 spectators and staff, also check the arms, fingers and wristwear against their own lower garments, legs, layers and shoulder bag, if worn.",
+    "supporting_sleeve_openings_checked": 187070,
+    "supporting_poses_missing_a_sleeve_contact": 0,
+    "fastenings": {
+      "vocal": {
+        "count": 20,
+        "poses": 192,
+        "post_min_mm": 2.4252,
+        "button_min_mm": 2.1693,
+        "peak_lateral_mm": 1.1643,
+        "separate": [],
+        "quarter_frames": {
+          "samples": 15360,
+          "misses": 0,
+          "warnings": 0,
+          "min_depth_mm": 2.42615,
+          "max_movement_mm": 1.17307
+        }
+      },
+      "keys": {
+        "count": 10,
+        "poses": 48,
+        "post_min_mm": 3.0474,
+        "button_min_mm": 2.2772,
+        "peak_lateral_mm": 0.9616,
+        "separate": [],
+        "quarter_frames": {
+          "samples": 1920,
+          "misses": 0,
+          "warnings": 0,
+          "min_depth_mm": 3.07393,
+          "max_movement_mm": 0.96164
+        }
+      },
+      "guitar": {
+        "count": 26,
+        "poses": 672,
+        "post_min_mm": 2.658,
+        "button_min_mm": 2.3034,
+        "peak_lateral_mm": 1.209,
+        "separate": [],
+        "quarter_frames": {
+          "samples": 69888,
+          "misses": 0,
+          "warnings": 0,
+          "min_depth_mm": 2.66099,
+          "max_movement_mm": 1.22326
+        }
+      },
+      "drums": {
+        "count": 10,
+        "poses": 96,
+        "post_min_mm": 3.0497,
+        "button_min_mm": 2.3342,
+        "peak_lateral_mm": 0.9466,
+        "separate": [],
+        "quarter_frames": {
+          "samples": 3840,
+          "misses": 0,
+          "warnings": 0,
+          "min_depth_mm": 3.06309,
+          "max_movement_mm": 0.94668
+        }
+      },
+      "bass": {
+        "count": 10,
+        "poses": 672,
+        "post_min_mm": 2.7912,
+        "button_min_mm": 2.1344,
+        "peak_lateral_mm": 1.2255,
+        "separate": [],
+        "quarter_frames": {
+          "samples": 26880,
+          "misses": 0,
+          "warnings": 0,
+          "min_depth_mm": 2.82379,
+          "max_movement_mm": 1.22564
+        }
+      }
+    },
+    "fastening_method": "Evaluate jacket buttons, shirt studs and belt rivets in every band cycle. Test the back post and front face against the local cloth triangle after deformation, in millimetres. The hair and hand finishing nodes do not affect these points.",
+    "fastening_checks": 29472,
+    "fastening_contact_samples": 117888,
+    "contact_test": "Each quarter frame, check that the back of the button enters the garment and that its face clears the outer surface. Intersect the hardware with the surrounding fabric and measure the shift from the local stitch. Includes the whole frames.",
+    "exclusions": "A clean result for these surfaces cannot establish contact across the whole scene. These checks do not measure handshakes, contact between different people, railing clearance, hidden skin, all accessory pairs or every subframe.",
+    "method": "Triangle overlaps between exposed arms or hands and the jersey or jacket. Measured one pose per frame of each selected performance cycle, with hair finishing disabled.",
+    "sleeve_end_caps": "Closed geometry where arms leave fabric. These intentional overlaps are excluded.",
+    "poses_with_other_contacts": 0,
+    "long_hair_method": "Separately checked the finished vocalist and bassist hair against the outer clothing, harness, arms and hands.",
+    "long_hair_poses": {
+      "vocal": 192,
+      "bass": 672
+    },
+    "long_hair_hits": 0,
+    "quarter_frames": {
+      "periods": {
+        "band": 6720,
+        "spectators": 381920
+      },
+      "subdivisions": 4,
+      "people": 1121,
+      "total_samples": 388640,
+      "between_frames": 291480,
+      "unexpected_contacts": 0,
+      "method": "Repeat the sleeve tests at the whole, quarter, half and three-quarter poses of every frame of each performance cycle. Compare bare arms, hands and wristwear against the clothing and carried bags of the wearer. Sample stage wrists and hands against their own shirts and jackets. Ignore the normal opening at the cuff."
+    },
+    "final_fittings": {
+      "intermediate_poses": {
+        "people": 21,
+        "hem_measurements": 5036,
+        "method": "Sample each rigged visitor in this fit test four times per frame, including the skirt. On each pair of trousers or shorts, also test the distance between the two edges of the centre seam after the armature moves them.",
+        "trousers": 20,
+        "join_measurements": 4700,
+        "peak_separation_mm": 0.0
+      },
+      "hems": {
+        "people": 1116,
+        "measurements": 95480,
+        "cuts": {
+          "shirt": 530,
+          "pullover": 66,
+          "jersey": 520
+        },
+        "observed_conflicts": 0,
+        "method": "One pose per frame through each performance cycle. Check the side and lower edge of each shirt against the upper region of the lower garment. Also check the direction of the fabric triangles for folds that turn inside out."
+      },
+      "wristwear": {
+        "wearers": 425,
+        "pieces": {
+          "ribbon": 559,
+          "watch": 92
+        },
+        "piece_poses": 110426,
+        "observed_conflicts": 0,
+        "peak_nearest_lip_to_skin_at_reference_height_mm": 1.1773,
+        "method": "Sample twice per frame. Check the band surface and watch case against the wrist and against other bands. Verify that the watch case meets its strap and the crystal meets its case. The distance uses the closest point sampled on the inward curl of each band and is normalized to a 1.78 m figure."
+      },
+      "satchels": {
+        "people": 70,
+        "measurements": 11844,
+        "peak_pin_offset_at_reference_height_mm": 0.11868,
+        "observed_conflicts": 0,
+        "method": "Check the case, webbing, stitching and metal against the shirt, arms, fingers, legs and layers twice per frame. Compare the end centre of the strap to the centre of the corresponding anchor, normalized to a 1.78 m figure."
+      },
+      "studio_tests": [
+        {
+          "seed": 7801,
+          "period": 75,
+          "samples": 300,
+          "problems": {
+            "crown at nape": 0,
+            "wristbands 0 1": 0,
+            "wristbands 0 2": 0,
+            "wristbands 1 2": 0,
+            "hair at cap": 0,
+            "head at cap": 0
+          },
+          "examples": {},
+          "margins": {},
+          "smallest_polygon": 1.3012024790981513e-09
+        },
+        {
+          "seed": 308,
+          "period": 72,
+          "samples": 288,
+          "problems": {
+            "crown at nape": 0,
+            "wristbands 0 1": 0,
+            "elastic at tail": 0,
+            "tail mounted": 0,
+            "hair at jacket": 0,
+            "ribbons at jacket": 0
+          },
+          "examples": {},
+          "margins": {
+            "ear R": [
+              1.1662,
+              68.25
+            ],
+            "ear L": [
+              1.1662,
+              68.0
+            ],
+            "tip to cloth": [
+              35.44091060757637,
+              56.0
+            ]
+          },
+          "smallest_polygon": 2.5081279067529216e-11
+        }
+      ],
+      "studio_note": "Quarter frames of the Two Fans walk cycles, using the studio file. An expected join missing or an unintended overlap counts as one problem for a given surface and pose. The nape uses a patch of the rear scalp. The earring margin measures the lobe point inside the stud. The ponytail margin measures hair tip to clothing. Distances are in millimetres."
+    },
+    "cafe_seats": 36,
+    "cafe_poses": 3659,
+    "table_edges": {
+      "diners": 4,
+      "quarter_frame_poses": 1644,
+      "hits": 0,
+      "outer_diameter_mm": 890,
+      "top_diameter_mm": 866,
+      "chair_offset_mm": 49,
+      "method": "Three patio tables and one table upstairs. For the four diners closest to the rims, repeat the seated check four times per frame. Contact between an occupied chair and legs is excluded as in the main check."
+    },
+    "cafe_method": "At each frame of the 36 cafe performances, test the body mesh including hands, sleeves and shoes against nearby fixtures. Furniture is sampled in its fixed position. Contact between the chair and a seated leg is expected and excluded. Test area extends 98 cm to each side of the actor. Ground planes, separate linked portraits and objects outside the selected architectural collections are excluded.",
+    "cafe_hits": 0,
+    "boot_tops": {
+      "bass": {
+        "period": 48,
+        "poses": 96,
+        "hits": {},
+        "worst": {},
+        "rows": {}
+      },
+      "drums": {
+        "period": 96,
+        "poses": 768,
+        "hits": {},
+        "worst": {},
+        "rows": {}
+      },
+      "guitar": {
+        "period": 96,
+        "poses": 192,
+        "hits": {},
+        "worst": {},
+        "rows": {}
+      },
+      "keys": {
+        "period": 48,
+        "poses": 96,
+        "hits": {},
+        "worst": {},
+        "rows": {}
+      },
+      "vocal": {
+        "period": 192,
+        "poses": 384,
+        "hits": {},
+        "worst": {},
+        "rows": {}
+      }
+    },
+    "boot_method": "Test the animated lower trousers against the upper, strap and shaft of each stage boot twice per frame. Exclude the cap over the opening where the leg enters the boot. The drummer test spans all of the final 384 frames. The others each cover a complete motion cycle.",
+    "locks": {
+      "people": 1116,
+      "samples": 95480,
+      "intersections": 0,
+      "fitted_people": 101,
+      "quarter_samples": 34020,
+      "quarter_intersections": 0,
+      "method": "Check hair triangles against clothing, bag, strap, hands and arms of the same figure. First take one sample per frame for a whole cycle. Sample the fitted styles again at quarter frames. The microphone and bass players have a separate shoulder check.",
+      "limits": "Hair may meet or overlap the scalp, cap or another strand of hair. These are discrete sample times. The check cannot rule out every overlap between two people."
+    },
+    "cups": {
+      "fans": 277,
+      "detailed_samples": 488,
+      "supporting_samples": 107596,
+      "peak_cuff_to_palm_degrees": 38.36,
+      "peak_cup_lean_degrees": 2.59,
+      "supporting_max_forearm_to_palm_degrees": 47.22,
+      "estimated_max_contact_mm": 0.295,
+      "self_intersections": 0,
+      "sampled_hands_without_contact": 0,
+      "method": "Follow the palm and fingers at quarter-frame intervals for a complete loop. Check non-adjacent hand triangles against one another. Test hand contact with the cup mesh and estimate the deepest fingertip contact against a round section through the paper wall. Angles use the heading of the grip and the lower sleeve on Fan 864 or a line along the bare or covered forearm on supporting figures.",
+      "limits": "Contact is intentional. Compression is a radial estimate in the unscaled body model. These angles describe the model and are not medical measurements."
+    },
+    "hoods": {
+      "people": 34,
+      "poses": 11528,
+      "anchor_measurements": 103752,
+      "largest_gap_mm": 0.003617740252842257,
+      "minimum_chest_drop_mm": 2.0743590776935363,
+      "minimum_collar_drop_mm": 7.333754265201145,
+      "minimum_vertical_drop_mm": -2.249002456665039,
+      "vertical_under_2mm": 5,
+      "method": "Evaluate the matching points along the lower collar rib and the top of the hood at quarter frames throughout the loop. Check the drop of the next row along the normals of both the top chest ring and the collar rib, plus the distance between the outer anchors. The vertical component can reverse as a wearer leans forward. The two panels remain separate pieces."
+    },
+    "upper_arm": {
+      "people": 47,
+      "arms": 62,
+      "new_triangles": 2244,
+      "samples": 21752,
+      "crossings": 0,
+      "smallest_triangle_mm2": 21.921,
+      "method": "At the join between the shoulder and biceps, verify that each edge has two adjacent faces with consistent winding. Then sample each quarter frame to look for folded or intersecting surfaces and degenerate triangles around the join."
+    },
+    "silhouette": {
+      "method": "Measure opposite points on horizontal shirt loops, including the diagonals. Follow the radius between the hem and the loop closest to 159 mm above it. The largest rise above a straight line joining those radii is the crest. Extension measures the difference between the two ends. A shirt over bent knees needs more room. Dimensions are normalized to a reference standing height of 1780 mm.",
+      "limbs": "Arm path follows estimated centres at the first sleeve ring, elbow and wrist. Reach is the direct distance from there at the shoulder to the farthest hand vertex. Hip to shoe runs from the belt centre to the centre of each shoe mesh. These surface estimates include cloth movement. The ratios use the assigned standing height.",
+      "limits": "These are whole-frame samples of the repeating poses. The maxima can occur on different people at different times. Both the cut of the sleeve and the angle of a bent arm affect the measurements. These values help locate shots for review. They are neither a measurement of skeleton length nor a guarantee that all clothing falls naturally.",
+      "all_visitors": {
+        "people": 1116,
+        "poses": 95480,
+        "max_hem_crest_mm": 6.66709,
+        "max_hem_extension_mm": 26.48841,
+        "peak_reach_over_height": 0.44582,
+        "peak_arm_path_over_height": 0.36228,
+        "peak_upper_over_height": 0.19449,
+        "peak_forearm_over_height": 0.1788,
+        "peak_hip_to_shoe_over_height": 0.5094
+      },
+      "by_action": {
+        "chat": {
+          "people": 226,
+          "poses": 19476,
+          "max_hem_crest_mm": 4.63814,
+          "max_hem_extension_mm": 11.59948,
+          "peak_reach_over_height": 0.44276,
+          "peak_arm_path_over_height": 0.36228,
+          "peak_upper_over_height": 0.19449,
+          "peak_forearm_over_height": 0.1788,
+          "peak_hip_to_shoe_over_height": 0.49787
+        },
+        "cheer": {
+          "people": 130,
+          "poses": 6277,
+          "max_hem_crest_mm": 5.79197,
+          "max_hem_extension_mm": 14.36195,
+          "peak_reach_over_height": 0.42989,
+          "peak_arm_path_over_height": 0.34316,
+          "peak_upper_over_height": 0.19239,
+          "peak_forearm_over_height": 0.16415,
+          "peak_hip_to_shoe_over_height": 0.5094
+        },
+        "clap": {
+          "people": 39,
+          "poses": 1872,
+          "max_hem_crest_mm": 4.66111,
+          "max_hem_extension_mm": 16.79558,
+          "peak_reach_over_height": 0.31413,
+          "peak_arm_path_over_height": 0.32768,
+          "peak_upper_over_height": 0.17952,
+          "peak_forearm_over_height": 0.14947,
+          "peak_hip_to_shoe_over_height": 0.49736
+        },
+        "dance": {
+          "people": 83,
+          "poses": 4022,
+          "max_hem_crest_mm": 5.43286,
+          "max_hem_extension_mm": 15.89429,
+          "peak_reach_over_height": 0.41727,
+          "peak_arm_path_over_height": 0.33397,
+          "peak_upper_over_height": 0.19397,
+          "peak_forearm_over_height": 0.1503,
+          "peak_hip_to_shoe_over_height": 0.50683
+        },
+        "drink": {
+          "people": 183,
+          "poses": 18984,
+          "max_hem_crest_mm": 4.99911,
+          "max_hem_extension_mm": 12.39248,
+          "peak_reach_over_height": 0.44582,
+          "peak_arm_path_over_height": 0.35485,
+          "peak_upper_over_height": 0.19165,
+          "peak_forearm_over_height": 0.17164,
+          "peak_hip_to_shoe_over_height": 0.49876
+        },
+        "lean": {
+          "people": 41,
+          "poses": 4279,
+          "max_hem_crest_mm": 4.21923,
+          "max_hem_extension_mm": 10.23656,
+          "peak_reach_over_height": 0.235,
+          "peak_arm_path_over_height": 0.33365,
+          "peak_upper_over_height": 0.17686,
+          "peak_forearm_over_height": 0.15683,
+          "peak_hip_to_shoe_over_height": 0.45561
+        },
+        "phone": {
+          "people": 127,
+          "poses": 13460,
+          "max_hem_crest_mm": 4.70498,
+          "max_hem_extension_mm": 13.06158,
+          "peak_reach_over_height": 0.42577,
+          "peak_arm_path_over_height": 0.32889,
+          "peak_upper_over_height": 0.18788,
+          "peak_forearm_over_height": 0.14638,
+          "peak_hip_to_shoe_over_height": 0.49829
+        },
+        "sit": {
+          "people": 45,
+          "poses": 4558,
+          "max_hem_crest_mm": 6.66709,
+          "max_hem_extension_mm": 26.48841,
+          "peak_reach_over_height": 0.35339,
+          "peak_arm_path_over_height": 0.31359,
+          "peak_upper_over_height": 0.17396,
+          "peak_forearm_over_height": 0.14443,
+          "peak_hip_to_shoe_over_height": 0.43098
+        },
+        "transit": {
+          "people": 36,
+          "poses": 1504,
+          "max_hem_crest_mm": 6.22035,
+          "max_hem_extension_mm": 14.72336,
+          "peak_reach_over_height": 0.43678,
+          "peak_arm_path_over_height": 0.33706,
+          "peak_upper_over_height": 0.17781,
+          "peak_forearm_over_height": 0.15976,
+          "peak_hip_to_shoe_over_height": 0.49924
+        },
+        "watch": {
+          "people": 206,
+          "poses": 21048,
+          "max_hem_crest_mm": 5.11011,
+          "max_hem_extension_mm": 16.8848,
+          "peak_reach_over_height": 0.4419,
+          "peak_arm_path_over_height": 0.35028,
+          "peak_upper_over_height": 0.19072,
+          "peak_forearm_over_height": 0.16253,
+          "peak_hip_to_shoe_over_height": 0.50048
+        }
+      }
+    },
+    "raised_arms": {
+      "arm_samples": 190752,
+      "comparison": {
+        "cheer": {
+          "people": 130,
+          "largest_reach_before": 0.463606,
+          "largest_reach_after": 0.429933
+        },
+        "dance": {
+          "people": 83,
+          "largest_reach_before": 0.45397,
+          "largest_reach_after": 0.417271
+        },
+        "phone": {
+          "people": 127,
+          "largest_reach_before": 0.451327,
+          "largest_reach_after": 0.42577
+        }
+      },
+      "definition": "Peak distance from the sleeve at the shoulder to the farthest hand vertex over assigned height. Four samples per frame plus the return to the first pose. The original and final populations are the same. See Overhead.json."
+    },
+    "four_samples_per_frame": {
+      "shorts_and_skirts": {
+        "people": 473,
+        "samples": {
+          "shorts": 133228,
+          "skirts": 28360
+        },
+        "div": 4,
+        "stride": 1,
+        "contacts": {}
+      },
+      "arms_against_head_and_opposite_arm": {
+        "live_hands": 1452,
+        "characters": 1116,
+        "poses": 381920,
+        "pairs": 3055360,
+        "triangles_tested_for": 1624,
+        "subdivisions": 4,
+        "contacts": {}
+      },
+      "gallery_hands": {
+        "finished_hands": true,
+        "flags": {},
+        "counts": {},
+        "subdivisions": 4,
+        "actors": 141,
+        "hands": 282,
+        "joined": 250,
+        "evaluations": 54560
+      },
+      "details": "For skirts and shorts, compare fabric with the exposed legs. Check each hand and forearm against the opposite limb and the head, including the cap and linked face. The last test follows the fingers on the lower-detail cheering and dancing figures. Use the rendered finger shapes. Trace a single connected surface and test for self-intersection. Check the boundary at the wrist for a full weld, outward faces and thickness. At a long sleeve the hidden wrist meets the cuff."
+    },
+    "polo_shirts": {
+      "shirts": 55,
+      "subdivisions": 4,
+      "poses": 17700,
+      "buttons": 165,
+      "button_poses": 53100,
+      "unattached": [],
+      "sleeve": {
+        "fan": 1027,
+        "poses": 348,
+        "maximum_edge_mm": 40.05,
+        "maximum_growth_mm": 4.751,
+        "stretch_flags": 0
+      },
+      "method": "Check a triangle contact at the back of each button against both the strip and the shirt. Both sides of the strip and the two folds of the collar must each meet the shirt. For the seated speaker, check the seven bands of the right sleeve between shoulder and cuff for sudden extension."
+    },
+    "armholes": {
+      "people": 1121,
+      "arms": 1814,
+      "long_sleeves": 428,
+      "subdivisions": 4,
+      "poses": 619328,
+      "underlap_mm": 2.9044,
+      "side_mm": 1.0341,
+      "adjusted_arms": 236,
+      "adjusted_visitors": 207,
+      "method": "At each short sleeve or vest, project the open edge of the skin onto the plane of the opening. Check that every point is inside the rim and behind its deepest point. Report the smallest margins in millimetres. This checks the inserted edge, not every part of the biceps. The long sleeves have separate contact checks."
+    },
+    "under_the_sleeve": {
+      "fans": 65,
+      "sides": 80,
+      "poses": 86448,
+      "subdivisions": 16,
+      "unexpected_intersections": 0,
+      "upper_arm_ends": 67,
+      "shirts_eased": 34,
+      "method": "Check both arms on the posed meshes at sixteen instants per frame across each action cycle. Allow the intentional join inside each sleeve. Most earlier contacts were out of sight. See InsideTheSleeve.png for a visible one."
+    },
+    "hand_surfaces": {
+      "hands": 1452,
+      "people": 897,
+      "samples": 125210,
+      "contacts": 0,
+      "method": "Inspect the extended hand surfaces generated by the live hand modifiers. Sample every whole frame over a cycle. Check triangle intersections within a hand, against the other hand and against selected surfaces on the same person. Include the extra edge at the covered wrist.",
+      "limits": "Exclude the adjacent arm, the same wrist accessories, the opening at the sleeve, other people, separate head objects and the finishing geometry on hair. Neighbouring triangles sharing a vertex within a hand are excluded."
+    },
+    "elbow_tests": {
+      "people": 1121,
+      "arms": 2242,
+      "arm_samples": 777280,
+      "subdivisions": 4,
+      "sampled_bends_with_crossings": 0,
+      "limits": "One repeating body cycle per person. The drum pedal has a separate score and separate tests. These measurements use surfaces, including clothing. They cannot tell how straight a bone is. The triangle test looks for non-neighbouring faces crossing in the sampled elbow region. It excludes decorative strands and the finishing pass on the playing hands. Other surfaces and times between samples can still overlap.",
+      "extra_sections": {
+        "people": 488,
+        "arms": 681,
+        "new_vertices": 29952,
+        "smallest_new_triangle_mm2_on_keys": 3.96215,
+        "method": "Insert longitudinal rows and fit the bony point and the inside fold at each shape key. Wrist, finger, face and shirt vertices keep their positions. Illustrated in ElbowArc.png."
+      },
+      "long_sleeves": {
+        "people": 100,
+        "sleeves": 171,
+        "sleeves_with_extra_rows": 151,
+        "new_vertices": 7248,
+        "edges_checked_for_two_faces": 18120,
+        "minimum_triangle_mm2_on_keys": 27.840265,
+        "poses": 59648,
+        "fold_crossings": 0,
+        "poses_meeting_body_at_underarm": 15219,
+        "method": "Round the outer bend, retain a short crease inside and preserve the wrists. Check the fitted panels against themselves and the mesh of the wearer at four points per frame, including the finished hands. Exclude adjacent faces sharing points. The remaining overlaps all occurred at the join between sleeve and torso on the panel between original rows 5 and 6 (zero based) on the simpler 12-row cut. Separate linked heads and scenery are outside this check. See LongSleeves.png."
+      },
+      "details": "Elbows.json and Elbows.csv"
+    },
+    "moving_hems": {
+      "people": 1116,
+      "poses": 381920,
+      "pocket_adjustments": {
+        "Fan  425 • Dance": 3.25
+      },
+      "dense_retest": {
+        "425": 752
+      },
+      "intersections": 0,
+      "method": "Read the triangles in the current pose, including changes to the diagonal across a bending quad. Test lower shirt panels and hem tape against the trousers, shorts and waist at four samples per frame. Repeat the affected motion at sixteen samples per frame after adjusting the pocket. The lower opening is intentional."
+    },
+    "phone_grips": {
+      "people": 127,
+      "samples": 53840,
+      "samples_per_frame": 4,
+      "left": 68,
+      "right": 59,
+      "long": 22,
+      "bands": 107,
+      "watches": 14,
+      "minimum_ratio": 0.8215,
+      "maximum_ratio": 0.96689,
+      "details": "Wrists.json",
+      "example": "IndependentDrive.png",
+      "method": "Follow each phone holder for one loop. Compare the wrist area with the open-hand model. Check the wrist for folds and crossings with the case, screen and exposed wristwear. Allow the overlap as the arm enters the sleeve."
+    }
+  },
+  "entrance_fit": {
+    "people": 5,
+    "hem_samples_including_step_up": 1946,
+    "worst_centre_seam_mm": 0.0,
+    "outside_shirt_contacts": 0,
+    "inside_leg_checks": 6177,
+    "inside_leg_people": 20,
+    "upper_panel_intersections": 0,
+    "method": "Inspect the shirt sides and lower edge on the five walkers on the entrance steps. Include their climb and a complete level stride. For each pair of trousers or shorts on 20 featured visitors, check triangles over the seat and upper legs at quarter frames. Skip triangles sharing a vertex, counting the two edges of the sewn centre line as one. These counts include the closing sample."
+  },
+  "proximity": {
+    "where": "Selected pairs on the river, promenade, balcony, street, atrium and courtyard. Extra frames for walking paths and for people whose positions changed.",
+    "method": "Triangle intersections between two evaluated figures on one animation frame, including linked head meshes. A height estimate helped select the samples. Objects hidden by a wall or another person may still have been sampled.",
+    "limitations": "Not every actor pair or frame. This checks surfaces of the two people. It excludes separate set dressing, the band and contacts between frames.",
+    "placement_adjustments": 149,
+    "people": 1021,
+    "pairs": 1463,
+    "pair_frames": 207876,
+    "pairs_with_overlaps": 0,
+    "frames_with_overlaps_by_pair": {},
+    "late_spacing": {
+      "people_moved": [
+        483,
+        659,
+        660
+      ],
+      "pairs": 15,
+      "first": 1,
+      "last": 3072,
+      "pair_frames": 46080,
+      "pairs_with_overlaps": 0,
+      "quarter_poses_by_figure": {
+        "13": 192,
+        "483": 456,
+        "658": 324,
+        "659": 340,
+        "660": 368
+      },
+      "projected_gaps_mm": {
+        "13 483": 295.518,
+        "658 659": 77.415,
+        "659 660": 46.045
+      },
+      "near_rail": {
+        "poses": {
+          "660": 368,
+          "659": 340,
+          "483": 456
+        },
+        "fixture_candidates": {
+          "660": 2137,
+          "659": 1369,
+          "483": 0
+        },
+        "intersections": 0
+      },
+      "method": "After the new grips changed the reach of the elbows, three people needed room. Check fifteen nearby pairs on every film frame, including the attached portraits and cups. Separately take a quarter-frame sample through each gesture loop. For the three closest pairs in question, project every vertex onto the horizontal line between the two origins. Record how far apart the two intervals stay, allowing the two gestures to be at different phases. These are separations along that line.",
+      "scope": "Separate from the camera-selected samples, which may overlap these checks. Test the three people against nearby fixtures on quarter frames too. The floor dancer next to 483 is included in the pair check. No tested fixtures were close enough to 483 to require a triangle test."
+    },
+    "whole_route": {
+      "whole_frames": 3072,
+      "search": {
+        "stationary": 1064,
+        "moving": 52,
+        "primary": 1116,
+        "considered": 622170,
+        "broad": 393,
+        "parts": 362,
+        "narrow": 7,
+        "planned": 1032
+      },
+      "mesh_tests": 1032,
+      "contacts": 0,
+      "how": "Compare the occupied regions of every pair of visitors. For a pair of repeating gestures use the common cycle up to the length of the film. For walking paths and boat passengers use visible frames. Test triangle intersections where the bounds for the same instant cannot establish separation. Includes all 45 seated people. Excludes the musicians.",
+      "limits": "Whole frames only. Excludes scenery and self-intersections, which have separate checks. A collision check cannot judge whether the spacing feels natural."
+    },
+    "tables": {
+      "people": 36,
+      "samples": 14636,
+      "contacts": 0,
+      "method": "Sample all 36 seated patrons at quarter frames. Test adjacent cafe furniture, table settings and fixtures. Exclude intentional contacts between legs and chairs."
+    },
+    "gesture_spacing": {
+      "subdivisions": 16,
+      "results": {
+        "26 369": {
+          "samples": 768,
+          "closest_sample": 48.1875,
+          "separation_mm": 34.286
+        },
+        "209 458": {
+          "samples": 33024,
+          "closest_sample": 580.3125,
+          "separation_mm": 18.646
+        },
+        "823 825": {
+          "samples": 49152,
+          "closest_sample": 132.3125,
+          "separation_mm": 12.573
+        }
+      },
+      "people": 6,
+      "method": "For each of the last three pairs, project the triangles in six body regions onto 25 directions. At each time and for each pair of regions, at least one direction must separate the two. This gives a lower bound on their clearance at that instant. Values rounded down to 0.001 mm. Tests end at a common loop or the length of the film."
+    }
+  },
+  "railings": {
+    "stationary_people": 323,
+    "walkers": 6,
+    "stationary_poses": 30029,
+    "walker_poses": 2448,
+    "fittings_in_search": 1425,
+    "poses_with_intersections": 0,
+    "placement_changes_in_railspace": 103,
+    "method": "Check each repeating performance for one complete period. Test six moving paths during selected shots. Use triangle tests against nearby handrails, colonnades, chair backs, side tables, selected palms and other fittings around the Riverwalk, stairs, balconies and courtyard.",
+    "limits": "Whole frames only. Excludes most ground surfaces except for the switchback stairs. Also excludes separate facial portraits and objects outside the selected fixtures or local search area. An intersection test cannot detect every visual issue.",
+    "quarter_frames": {
+      "visitors": 329,
+      "samples": 129908,
+      "intersections": 0,
+      "step": "1/96 second",
+      "changes": "Tightened the three hanging light strands on the east gallery. Fan 1048 moved 56 mm along the same stair tread.",
+      "scope": "Same visitors and fixtures. Use the visible portion of each sampled walking path. Exclude separate head objects and most floor surfaces."
+    },
+    "fingers": {
+      "visitors_with_contact_before": [
+        627,
+        628,
+        673,
+        697,
+        749,
+        756,
+        783,
+        1063
+      ],
+      "adjustments_xy_mm": {
+        "627": [
+          -36,
+          18
+        ],
+        "628": [
+          -27,
+          18
+        ],
+        "673": [
+          -116,
+          0
+        ],
+        "697": [
+          0,
+          40
+        ],
+        "735": [
+          -116,
+          0
+        ],
+        "749": [
+          75,
+          0
+        ],
+        "756": [
+          136,
+          0
+        ],
+        "783": [
+          0,
+          50
+        ],
+        "1063": [
+          0,
+          140
+        ]
+      },
+      "poses": 11248,
+      "intersections": 0,
+      "nearby_pairs": {
+        "625 627": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "626 627": {
+          "samples": 49152,
+          "closest_sample": 189.25,
+          "separation_mm": 92.657
+        },
+        "627 628": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "628 667": {
+          "samples": 49152,
+          "closest_sample": 1009.5625,
+          "separation_mm": 37.506
+        },
+        "628 668": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "672 673": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "672 735": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "673 674": {
+          "samples": 37632,
+          "closest_sample": 1625.0,
+          "separation_mm": 90.97
+        },
+        "673 734": {
+          "samples": 14896,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "673 735": {
+          "samples": 49152,
+          "closest_sample": 2040.125,
+          "separation_mm": 32.053
+        },
+        "673 736": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "674 735": {
+          "samples": 1536,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "696 697": {
+          "samples": 1584,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "697 698": {
+          "samples": 1584,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "697 745": {
+          "samples": 41184,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "697 746": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "734 735": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "735 736": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "748 749": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "749 750": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "749 827": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "749 828": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "755 756": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "756 757": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "756 831": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "756 832": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "756 833": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "782 783": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "783 784": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        },
+        "1063 1064": {
+          "samples": 49152,
+          "closest_sample": 1.0,
+          "separation_mm": 110.0
+        }
+      },
+      "step": "1/384 second",
+      "method": "After fitting the individual fingers, walk each affected pose through a full cycle at 16 samples per frame. Check the garment and hand surfaces against nearby fixtures. At the new marks, compare the volumes of fixed neighbours within two metres over the joint cycle up to the film duration. The separation is a lower bound at each sample, capped at 110 mm."
+    }
+  },
+  "switchback_stairs": {
+    "stance_adjustments": 21,
+    "visitors_with_landings": 29,
+    "poses_on_treads": 1897,
+    "poses_with_landings": 2670,
+    "minimum_clearance_mm": 7.124,
+    "lowest_sole_mm": 0.3499,
+    "highest_sole_mm": 0.3502,
+    "method": "Measure both shoes against the edges of the occupied tread. Include the higher tread’s front nosing in plan. Compare the lowest point on each sole with the upper surface of its step. Test the person against the structural and railing triangles around that step.",
+    "scope": "One complete loop per person at whole frames. The eight visitors on level landings are included in the fixture test only."
+  },
+  "shoe_placement": {
+    "close_walkers": 18,
+    "frames_across_selected_routes": 8304,
+    "shoe_plant_checks": 7720,
+    "peak_approach_or_stance_step_mm": 2.87,
+    "max_excursion_in_sustained_stance_mm": 0.0241,
+    "earlier_west_promenade_mm": 29.5793,
+    "method": "For each shoe, find three consecutive frames with its lowest vertex under 3 mm above the nominal walking plane. Record the horizontal travel of the mean position of the shoe vertices from the first to the second frame, including entry into stance. For runs with at least four such central frames, report the largest horizontal excursion from the first central frame. Thresholds can count a rolling heel as planted. The six distant and close boardwalk paths are listed separately. Two of those paths also enter the close sample.",
+    "quarter_frame_check": "Also check the two west promenade actors every quarter frame over frames 841 to 936. Test where socks meet shoes. Inspect edges of the lower garments and the shoes through one cycle.",
+    "west_promenade": {
+      "861": {
+        "stride": 25,
+        "period": 75,
+        "leg_repeat_mm": 0.0,
+        "whole_stride_motion_mm": 55.496119,
+        "leg_pairs": 281,
+        "whole_pairs": 81,
+        "contacts": 762,
+        "ankle_misses": 0,
+        "minimum_tuck_mm": 39.7341,
+        "cycle_repeat_mm": 0.0,
+        "flagged_edges": 0,
+        "checked_edges": 6512
+      },
+      "860": {
+        "stride": 25,
+        "period": 75,
+        "leg_repeat_mm": 0.0,
+        "whole_stride_motion_mm": 70.105776,
+        "leg_pairs": 281,
+        "whole_pairs": 81,
+        "contacts": 762,
+        "ankle_misses": 0,
+        "minimum_tuck_mm": 42.8762,
+        "cycle_repeat_mm": 0.0,
+        "flagged_edges": 0,
+        "checked_edges": 6512
+      }
+    },
+    "sample_intervals": {
+      "992": [
+        1081,
+        1296
+      ],
+      "991": [
+        1081,
+        1296
+      ],
+      "990": [
+        1081,
+        1581
+      ],
+      "989": [
+        1081,
+        1581
+      ],
+      "988": [
+        1081,
+        1581
+      ],
+      "987": [
+        1081,
+        1581
+      ],
+      "983": [
+        1081,
+        1581
+      ],
+      "982": [
+        1081,
+        1581
+      ],
+      "981": [
+        1081,
+        1581
+      ],
+      "980": [
+        1081,
+        1581
+      ],
+      "861": [
+        841,
+        936
+      ],
+      "860": [
+        841,
+        936
+      ],
+      "618": [
+        2041,
+        2616
+      ],
+      "617": [
+        2041,
+        2664
+      ],
+      "616": [
+        2041,
+        2640
+      ],
+      "615": [
+        2041,
+        2664
+      ],
+      "614": [
+        2041,
+        2664
+      ],
+      "613": [
+        2041,
+        2664
+      ]
+    },
+    "quay_stone": {
+      "method": "The decorative cross strips had been slightly raised. The top is now 0.89 mm above the nominal floor. Compare the minimum height of every body vertex on the 16 selected visitors in the area against that height. Excludes the separate linked head meshes.",
+      "people": 16,
+      "measurements": 1432,
+      "minimum_clearance_bound_mm": 0.29995
+    },
+    "rise": {
+      "people": 52,
+      "poses": 10076,
+      "toe_motion_mm": 6.7e-05,
+      "highest_outsole_min_mm": 1.4625,
+      "lowest_outsole_min_mm": 1.1605,
+      "peak_heel_height_mm": [
+        27.321,
+        35.516,
+        45.712
+      ],
+      "sock_checks": 10832,
+      "explanation": "The position of the tip of each shoe is held relative to its local ground. Measure the lowest tread vertex against that plane, then the heel above that height. Peak heel height gives the lowest, median and highest of the individual peaks."
+    }
+  },
+  "riverfront": {
+    "foot_traffic": {
+      "863": {
+        "frames": [
+          1,
+          840
+        ],
+        "minimum_m_s": 1.03345,
+        "mean_m_s": 1.03346,
+        "maximum_m_s": 1.03363,
+        "vertical_m_s": 0.0
+      },
+      "862": {
+        "frames": [
+          1,
+          840
+        ],
+        "minimum_m_s": 0.97724,
+        "mean_m_s": 0.97731,
+        "maximum_m_s": 0.97742,
+        "vertical_m_s": 0.0
+      },
+      "861": {
+        "frames": [
+          841,
+          936
+        ],
+        "minimum_m_s": 0.96662,
+        "mean_m_s": 0.96668,
+        "maximum_m_s": 0.96672,
+        "vertical_m_s": 0.0
+      },
+      "860": {
+        "frames": [
+          841,
+          936
+        ],
+        "minimum_m_s": 1.04646,
+        "mean_m_s": 1.04646,
+        "maximum_m_s": 1.04655,
+        "vertical_m_s": 0.0
+      },
+      "609": {
+        "frames": [
+          553,
+          840
+        ],
+        "minimum_m_s": 1.00573,
+        "mean_m_s": 1.00575,
+        "maximum_m_s": 1.00578,
+        "vertical_m_s": 0.13236
+      },
+      "607": {
+        "frames": [
+          553,
+          840
+        ],
+        "minimum_m_s": 1.01342,
+        "mean_m_s": 1.01344,
+        "maximum_m_s": 1.01347,
+        "vertical_m_s": 0.13337
+      }
+    },
+    "fabric": {
+      "1": {
+        "period_frames": 192,
+        "hoist_points": 45,
+        "max_hoist_mm": 0.0002,
+        "max_closure_mm": 0.0,
+        "fly_height_range_m": 1.1675,
+        "min_peak_mm_per_frame": 48.498,
+        "max_step_mm": 150.704
+      },
+      "2": {
+        "period_frames": 192,
+        "hoist_points": 45,
+        "max_hoist_mm": 0.00015,
+        "max_closure_mm": 0.0,
+        "fly_height_range_m": 0.7642,
+        "min_peak_mm_per_frame": 48.074,
+        "max_step_mm": 166.061
+      },
+      "3": {
+        "period_frames": 192,
+        "hoist_points": 45,
+        "max_hoist_mm": 0.00015,
+        "max_closure_mm": 0.0,
+        "fly_height_range_m": 1.0257,
+        "min_peak_mm_per_frame": 44.299,
+        "max_step_mm": 177.381
+      },
+      "4": {
+        "period_frames": 192,
+        "hoist_points": 45,
+        "max_hoist_mm": 0.00017,
+        "max_closure_mm": 0.0,
+        "fly_height_range_m": 1.1423,
+        "min_peak_mm_per_frame": 47.275,
+        "max_step_mm": 172.443
+      },
+      "5": {
+        "period_frames": 192,
+        "hoist_points": 45,
+        "max_hoist_mm": 0.00027,
+        "max_closure_mm": 0.0,
+        "fly_height_range_m": 0.9916,
+        "min_peak_mm_per_frame": 50.95,
+        "max_step_mm": 169.449
+      }
+    },
+    "peak_absolute_pearson_fly_height": 0.76935,
+    "shoes": {
+      "863": {
+        "frames": [
+          1,
+          840
+        ],
+        "feet": [
+          {
+            "tested": 352,
+            "stances": 32,
+            "median_mm": 0.0019,
+            "p95_mm": 4.0665,
+            "max_mm": 4.0665,
+            "at": 9,
+            "max_excursion_mm": 1.4649,
+            "max_swing_mm": 114.3571
+          },
+          {
+            "tested": 357,
+            "stances": 33,
+            "median_mm": 2.0981,
+            "p95_mm": 4.0665,
+            "max_mm": 4.0665,
+            "at": 22,
+            "max_excursion_mm": 4.4937,
+            "max_swing_mm": 112.0915
+          }
+        ],
+        "local_sole_min_mm": -0.4437,
+        "local_sole_max_mm": 1.4099
+      },
+      "862": {
+        "frames": [
+          1,
+          840
+        ],
+        "feet": [
+          {
+            "tested": 422,
+            "stances": 33,
+            "median_mm": 0.0077,
+            "p95_mm": 15.0607,
+            "max_mm": 15.0684,
+            "at": 91,
+            "max_excursion_mm": 11.8563,
+            "max_swing_mm": 106.0829
+          },
+          {
+            "tested": 416,
+            "stances": 32,
+            "median_mm": 0.0079,
+            "p95_mm": 16.9831,
+            "max_mm": 16.9907,
+            "at": 104,
+            "max_excursion_mm": 13.7787,
+            "max_swing_mm": 106.0873
+          }
+        ],
+        "local_sole_min_mm": 0.3706,
+        "local_sole_max_mm": 2.2551
+      },
+      "861": {
+        "frames": [
+          841,
+          936
+        ],
+        "feet": [
+          {
+            "tested": 48,
+            "stances": 4,
+            "median_mm": 0.0038,
+            "p95_mm": 2.8661,
+            "max_mm": 2.87,
+            "at": 870,
+            "max_excursion_mm": 0.0043,
+            "max_swing_mm": 105.0283
+          },
+          {
+            "tested": 42,
+            "stances": 3,
+            "median_mm": 0.0019,
+            "p95_mm": 0.0043,
+            "max_mm": 0.0043,
+            "at": 859,
+            "max_excursion_mm": 0.0043,
+            "max_swing_mm": 104.4387
+          }
+        ],
+        "local_sole_min_mm": 1.16,
+        "local_sole_max_mm": 1.16
+      },
+      "860": {
+        "frames": [
+          841,
+          936
+        ],
+        "feet": [
+          {
+            "tested": 44,
+            "stances": 4,
+            "median_mm": 0.0,
+            "p95_mm": 2.1269,
+            "max_mm": 2.5054,
+            "at": 913,
+            "max_excursion_mm": 0.0043,
+            "max_swing_mm": 119.6773
+          },
+          {
+            "tested": 46,
+            "stances": 4,
+            "median_mm": 0.0,
+            "p95_mm": 0.0043,
+            "max_mm": 0.0043,
+            "at": 854,
+            "max_excursion_mm": 0.0043,
+            "max_swing_mm": 119.2708
+          }
+        ],
+        "local_sole_min_mm": 1.16,
+        "local_sole_max_mm": 1.16
+      },
+      "609": {
+        "frames": [
+          553,
+          840
+        ],
+        "feet": [
+          {
+            "tested": 118,
+            "stances": 12,
+            "median_mm": 0.8265,
+            "p95_mm": 3.644,
+            "max_mm": 3.645,
+            "at": 838,
+            "max_excursion_mm": 3.1548,
+            "max_swing_mm": 108.5974
+          },
+          {
+            "tested": 120,
+            "stances": 12,
+            "median_mm": 0.0,
+            "p95_mm": 3.6438,
+            "max_mm": 3.6442,
+            "at": 802,
+            "max_excursion_mm": 0.8271,
+            "max_swing_mm": 111.0257
+          }
+        ],
+        "local_sole_min_mm": -0.291,
+        "local_sole_max_mm": 1.2666
+      },
+      "607": {
+        "frames": [
+          553,
+          840
+        ],
+        "feet": [
+          {
+            "tested": 132,
+            "stances": 11,
+            "median_mm": 1.2975,
+            "p95_mm": 13.204,
+            "max_mm": 13.2048,
+            "at": 764,
+            "max_excursion_mm": 11.2006,
+            "max_swing_mm": 110.2703
+          },
+          {
+            "tested": 132,
+            "stances": 11,
+            "median_mm": 0.0002,
+            "p95_mm": 13.2038,
+            "max_mm": 13.2043,
+            "at": 725,
+            "max_excursion_mm": 11.2006,
+            "max_swing_mm": 110.8195
+          }
+        ],
+        "local_sole_min_mm": 0.3531,
+        "local_sole_max_mm": 1.3826
+      }
+    },
+    "note": "World coordinates in metres. Speeds are horizontal distances between successive frames times 24. Flag heights track the free top corner. A single 192-frame wind cycle includes the return pose in the closure test.",
+    "action_method": "For each non-travelling riverfront visitor, compare sampled body vertices every 12 frames in the dock shot. Keep the largest displacement of any one sampled vertex over a half second for each person. Take the smallest such peak across all 130 people. This measures world motion, independent of the camera or whether a person is visible.",
+    "crowd": {
+      "people": 130,
+      "by_action": {
+        "drink": 21,
+        "chat": 55,
+        "watch": 18,
+        "phone": 13,
+        "lean": 3,
+        "sit": 20
+      },
+      "first": 553,
+      "last_sample": 829,
+      "interval_frames": 12,
+      "smallest_individual_peak_mm": 57.37
+    }
+  },
+  "equipment": {
+    "moorings": {
+      "6": {
+        "poses": 325,
+        "peak_mm": 0.023851447415142325,
+        "worst_frame": 263
+      },
+      "5": {
+        "poses": 308,
+        "peak_mm": 0.018223653924431465,
+        "worst_frame": 305
+      },
+      "4": {
+        "poses": 291,
+        "peak_mm": 0.01504018074208444,
+        "worst_frame": 23
+      },
+      "3": {
+        "poses": 274,
+        "peak_mm": 0.012938993920250193,
+        "worst_frame": 112
+      },
+      "2": {
+        "poses": 257,
+        "peak_mm": 0.012221452378713861,
+        "worst_frame": 109
+      },
+      "1": {
+        "poses": 240,
+        "peak_mm": 0.03497946261548316,
+        "worst_frame": 163
+      }
+    },
+    "instruments": {
+      "guitar": {
+        "frames": 672,
+        "hardware_triangle_intersections": [],
+        "fretboard_triangle_intersections": [],
+        "depth_inside_neck_mm": -0.114,
+        "closest_to_paint_mm": 8.798,
+        "minimum_pickup_vertex_and_centroid_gap_mm": 20.556,
+        "fret_hand_string_nearest_range_mm": [
+          0.047,
+          10.888
+        ]
+      },
+      "bass": {
+        "frames": 672,
+        "hardware_triangle_intersections": [],
+        "fretboard_triangle_intersections": [],
+        "depth_inside_neck_mm": -0.12,
+        "closest_to_paint_mm": 6.298,
+        "minimum_pickup_vertex_and_centroid_gap_mm": 0.098,
+        "fret_hand_string_nearest_range_mm": [
+          0.041,
+          8.418
+        ]
+      }
+    },
+    "note": "Each berth has two ropes. Measured both ends against the moving and fixed attachment coordinates. Instrument checks cover sampled hands and the modelled fretboard, paint and pickup surfaces. Distances to the strings include light finger contact.",
+    "stage": {
+      "vocal": {
+        "poses": 768,
+        "period": 192,
+        "steps_per_frame": 4,
+        "wrist": {
+          "triangles": 1407,
+          "crossings": 0,
+          "min_triangle_mm2": 1.5433145761489868,
+          "min_principal_spans_mm": [
+            43.2451171875,
+            34.1005859375
+          ],
+          "max_principal_spans_mm": [
+            44.81640625,
+            37.5068359375
+          ]
+        },
+        "body_crossings": 0,
+        "min_clearance_bound_mm": 2.783092498779297,
+        "grip_poses": 768,
+        "grips_in_contact": 768,
+        "peak_grip_compression_mm": 0.6397499420166035,
+        "wrist_method": "Check the palm and lower wrist through a full 192-frame cycle in the final pose, including the modifiers for wrist volume and knuckles. Ignore triangle pairs with shared vertices. The principal spans describe a section through the modeled wrist."
+      },
+      "drums": {
+        "poses": 384,
+        "period": 96,
+        "steps_per_frame": 4,
+        "hi-hat": {
+          "hits": 16,
+          "max_tip_gap_mm": 0.006596316583454609,
+          "arm_crossings": 0,
+          "max_bend_degrees": 19.09,
+          "thumb_contact": 384,
+          "index_contact": 384
+        },
+        "snare": {
+          "hits": 4,
+          "max_tip_gap_mm": 0.005859375,
+          "arm_crossings": 0,
+          "max_bend_degrees": 23.57,
+          "thumb_contact": 384,
+          "index_contact": 384
+        },
+        "grip_poses": 768,
+        "grips_in_contact": 768,
+        "peak_grip_compression_mm": 0.8670544624328613
+      },
+      "keys": {
+        "poses": 576,
+        "period": 48,
+        "steps_per_frame": 12,
+        "intersections": 0,
+        "strikes": 8,
+        "max_strike_gap_mm": 0.3178805708885193
+      }
+    },
+    "grip_method": "Sample the microphone and sticks throughout each cycle with the grip modifiers enabled. Check for contact with the palm or fingers, record peak compression of the skin, and test the microphone basket against the singer outside the gripping hand. The piano test compares both moving hands with the evaluated keyboard. Gaps on strikes are measured at the closest point of the sampled striking surface.",
+    "drummer_grip": "Each hand turns about its own stick. At 384 quarter-frame samples per hand, test the arm and hand against themselves, excluding adjacent triangles. Check for contact by the thumb and index finger against the turned stick. Estimate wrist bend between the fitted long axes of the forearm and palm. A sample can miss a brief contact.",
+    "articulation": {
+      "poses": 768,
+      "substeps": 4,
+      "attachment_contacts": {
+        "Concert | vowel against Lower arch": 768,
+        "Concert | vowel against Floor of mouth": 598,
+        "Concert | lower enamel against Lower arch": 768,
+        "Concert | lower enamel against Floor of mouth": 79
+      },
+      "external_contacts": 0
+    },
+    "articulation_method": "Compare the new tongue and lower teeth to the outer face surface, lips, upper teeth and mic in the moving rig. Interior attachments to the lower arch and the floor of the mouth are recorded separately. The check does not infer speech or lyrics.",
+    "playing": {
+      "notes": 137,
+      "finger_poses": 10752,
+      "checked_studs": 16128,
+      "unintended_intersections": 0,
+      "wrong_fingers": 0,
+      "reports": [
+        "Playing.json",
+        "Notes.csv"
+      ]
+    },
+    "guitar_clearance": {
+      "guitar": {
+        "poses": 1344,
+        "substeps": 2,
+        "cycle": 672,
+        "mic_sphere_clearance_mm": 14.2573,
+        "wire_triangle_pairs": {},
+        "contacts": [],
+        "examples": []
+      },
+      "bass": {
+        "poses": 1344,
+        "substeps": 2,
+        "cycle": 672,
+        "mic_sphere_clearance_mm": 15.3278,
+        "wire_triangle_pairs": {},
+        "contacts": [],
+        "examples": []
+      }
+    },
+    "playing_room": "Tested the bodies against modeled guitar and bass shells, pickups, switches, the surrounding stage hardware and effects. Counts of pairs of triangles at the strings include playing contact. The straps fasten to the instruments by design. The microphone test uses a 33.5 mm radius around each stand microphone.",
+    "drum_riser": {
+      "start": 2689,
+      "end": 3072,
+      "subdivisions": 4,
+      "samples": 1536,
+      "cushion_top_mm": 403.5,
+      "tested_hardware_groups": 12,
+      "seat_supported": 1536,
+      "contacts_with_rigid_surfaces": [],
+      "score_attacks_in_shot": 34,
+      "nominal_beater_gap_mm": [
+        0.05078125,
+        0.05078125
+      ],
+      "max_drive_error_radians": 1.4201063536223302e-07,
+      "shoe_to_pedal_mm": {
+        "hat": [
+          0.049706151399732335,
+          0.05013082444202155
+        ],
+        "kick": [
+          0.04950161038868828,
+          0.050311575272644404
+        ]
+      }
+    },
+    "pedal_test": "Over the final 384 frames, check the soles against the moving tread planes and the seated player against the hard parts of the kit, four times per frame. The cushion should remain in contact. Compare the beater with the kick drum wear patch at each scored attack. The downbeat chart covers all 207 kick attacks in the full piece.",
+    "music": "The stage gestures follow the pulse. They were animated to suggest live playing and may differ from individual notes in the score.",
+    "strap_clearance": {
+      "players": {
+        "guitar": {
+          "performer": "guitar",
+          "samples": 5376,
+          "contacts": [],
+          "subdivisions": 8,
+          "areas": [
+            "coat",
+            "layers",
+            "arms"
+          ],
+          "support_mm": [
+            0.422,
+            0.52,
+            0.694
+          ],
+          "top_arc_vertices": 280
+        },
+        "bass": {
+          "performer": "bass",
+          "samples": 5376,
+          "contacts": [],
+          "subdivisions": 8,
+          "areas": [
+            "coat",
+            "layers",
+            "arms"
+          ],
+          "support_mm": [
+            0.586,
+            0.862,
+            1.382
+          ],
+          "top_arc_vertices": 280
+        }
+      },
+      "method": "For both players test the binding, leather, stitching and buckle against the full coat including armhole joins, added clothing layers and arms over one loop. Eight samples per frame, with the extra finger and hair detail turned off. The three support distances in millimetres are the minimum, median and maximum across these poses of the nearest point on the top arc to the coat. Instrument attachment, fingers and hair are outside this specific check."
+    },
+    "costumes": {
+      "by_performer": {
+        "vocal": {
+          "samples": 768,
+          "hem_checks": 768,
+          "shirt_checks": 768,
+          "maximum": [
+            0.48069941997528076,
+            12.837258338928223,
+            0.20133745670318604,
+            0.4038693308830261
+          ],
+          "minimum": [
+            0.0,
+            10.002243041992188,
+            0.17455551028251648,
+            0.14325687289237976
+          ],
+          "contacts": {}
+        },
+        "keys": {
+          "samples": 192,
+          "hem_checks": 192,
+          "shirt_checks": 0,
+          "maximum": [
+            1.4310417175292969,
+            13.920296669006348,
+            0.34364408254623413,
+            0.33427852392196655
+          ],
+          "minimum": [
+            0.002288520336151123,
+            10.480661392211914,
+            0.2975069582462311,
+            0.31325551867485046
+          ],
+          "contacts": {}
+        },
+        "guitar": {
+          "samples": 2688,
+          "hem_checks": 2688,
+          "shirt_checks": 2688,
+          "maximum": [
+            0.9258489608764648,
+            12.542526245117188,
+            0.27403563261032104,
+            0.21436938643455505
+          ],
+          "minimum": [
+            0.04608839750289917,
+            10.851493835449219,
+            0.23287713527679443,
+            0.1785026341676712
+          ],
+          "contacts": {}
+        },
+        "drums": {
+          "samples": 384,
+          "hem_checks": 384,
+          "shirt_checks": 0,
+          "maximum": [
+            0.9946900606155396,
+            7.996838092803955,
+            0.1993359625339508,
+            0.21462982892990112
+          ],
+          "minimum": [
+            0.9287096261978149,
+            7.761324882507324,
+            0.16392438113689423,
+            0.19112683832645416
+          ],
+          "contacts": {}
+        },
+        "bass": {
+          "samples": 2688,
+          "hem_checks": 2688,
+          "shirt_checks": 0,
+          "maximum": [
+            0.01871168613433838,
+            12.099759101867676,
+            0.2653101682662964,
+            0.30861422419548035
+          ],
+          "minimum": [
+            0.0,
+            11.377752304077148,
+            0.24385850131511688,
+            0.21307669579982758
+          ],
+          "contacts": {}
+        }
+      },
+      "columns": [
+        "crest_mm",
+        "hollow_mm",
+        "right_reach_over_height",
+        "left_reach_over_height"
+      ],
+      "method": "Follow five stage coats from the belt to the rib cage and check reach. Test the coat, hem tape and trim against the belt, fittings, waist and legs. Require each buckle rail and stud to meet the leather. Check that the lower turn of the belt tucks into the trousers while its face stays clear. Compare both leather guitar straps including stitching and adjustment buckles with the moving jackets. Check the harness against the whole coat including the armhole seam, the lapels and other layers, sleeves and arms. Check the two front panels on the singer and guitarist against the moving coat and the six shirt buttons against the guitarist’s insert. Evaluate four times per frame over the gesture loops. Hair detail is disabled for this test."
+    }
+  },
+  "steps": {
+    "sounds": 157,
+    "people": 23,
+    "inside_frame": 77,
+    "surfaces": {
+      "brick": 91,
+      "tile": 66
+    },
+    "method": "Recalculate the cues from sole height in the final animation. Match each approach frame, surface, camera distance and stereo position to the score used in the mix. A step can fall inside the frame and still be obscured by another person."
+  },
+  "delivery": {
+    "view_layer": {
+      "frame": 1804,
+      "inactive_on_open": 29,
+      "deferred_matrices": 25,
+      "eyeline_transforms_ready": 4,
+      "evaluated_positions_matched": 6699,
+      "appearances_of_inactive_group": 282,
+      "least_samples_of_one_member_when_visible": 6,
+      "note": "At the balcony frame 29 actors were hidden. Four with eyeline controls had a world transform available, and Blender deferred 25. In an independent load I enabled viewport evaluation for the whole cast at the same frame. All object positions matched the production scene. I also checked each of those actors when visible during the original tour, with the normal visibility settings."
+    },
+    "mesh_signatures": 1758,
+    "shape_keys": 19482,
+    "objects": 6699,
+    "rigs": 26,
+    "material_images": 39,
+    "added_proofs": 4,
+    "sampled_frames": 57,
+    "actor_checks": 61880,
+    "sampled_positions": 837958386,
+    "method": "Compare vertex positions, mesh topology, UV coordinates, shape-key coordinates, material assignments and selected object properties from the rebuilt scene with the render master. Repeat with the packed edition. Compare evaluated characters and the film camera at three frames per shot after opening the packed file independently.",
+    "limits": "The release also contains an album timeline, packed audio, notes and the four photographs. These comparisons do not test every node parameter, every frame or the appearance of the scene on other computers."
+  },
+  "boardwalk_turns": {
+    "method": "Compare each animated head to the same pose with the additional turn disabled. Estimate the rigid transform from the cheeks and measure the residual over the tracked vertices and fixed parts.",
+    "turns": {
+      "863": {
+        "samples": 312,
+        "points": 6158,
+        "max_deviation_mm": 0.000172,
+        "first_peak": 76.5,
+        "fixed_mm": 0.0,
+        "peak_rotation_deg": 11.921,
+        "max_degrees_per_frame": 1.876
+      },
+      "862": {
+        "samples": 312,
+        "points": 5691,
+        "max_deviation_mm": 0.000157,
+        "first_peak": 61.0,
+        "fixed_mm": 0.0,
+        "peak_rotation_deg": 12.163,
+        "max_degrees_per_frame": 2.381
+      },
+      "861": {
+        "samples": 300,
+        "points": 14675,
+        "max_deviation_mm": 0.000158,
+        "first_peak": 74.75,
+        "fixed_mm": 2.2e-05,
+        "peak_rotation_deg": 39.731,
+        "max_degrees_per_frame": 4.307
+      },
+      "860": {
+        "samples": 300,
+        "points": 8025,
+        "max_deviation_mm": 0.000166,
+        "first_peak": 58.0,
+        "fixed_mm": 3e-05,
+        "peak_rotation_deg": 34.242,
+        "max_degrees_per_frame": 4.225
+      },
+      "609": {
+        "samples": 288,
+        "points": 13023,
+        "max_deviation_mm": 0.000189,
+        "first_peak": 60.5,
+        "fixed_mm": 0.0,
+        "peak_rotation_deg": 24.534,
+        "max_degrees_per_frame": 3.394
+      },
+      "607": {
+        "samples": 312,
+        "points": 5719,
+        "max_deviation_mm": 0.000179,
+        "first_peak": 15.75,
+        "fixed_mm": 0.0,
+        "peak_rotation_deg": 16.616,
+        "max_degrees_per_frame": 2.554
+      }
+    }
+  },
+  "linked_heads": {
+    "people": 724,
+    "poses": 252256,
+    "neck_separation_mm": 0.0008359041760980119,
+    "control_error_mm": 0.0007213224307633936,
+    "step": "1/96 second",
+    "short_hair": 226,
+    "method": "Reopen the distributed model, enable the finished fingers and the case modifier and identify the original vertex indices after welding. Compare both boundaries of the neck and follow all measured vertices on the head control through one period of each gesture."
+  },
+  "riverwalk_timing": {
+    "samples": 9774,
+    "walkers": {
+      "863": {
+        "start": 1,
+        "end": 840,
+        "leg_period": 26,
+        "body_period": 78,
+        "samples": 3357,
+        "leg_pairs": 3253,
+        "body_pairs": 3045,
+        "leg_mm": 0.0,
+        "whole_mm": 0.003814697265625,
+        "independent_mm": 41.621517181396484,
+        "knit": {
+          "contact_tests": 6714,
+          "min_tuck_mm": 44.0445,
+          "misses": []
+        }
+      },
+      "862": {
+        "start": 1,
+        "end": 840,
+        "leg_period": 26,
+        "body_period": 78,
+        "samples": 3357,
+        "leg_pairs": 3253,
+        "body_pairs": 3045,
+        "leg_mm": 0.0,
+        "whole_mm": 0.00762939453125,
+        "independent_mm": 29.86343765258789,
+        "knit": {
+          "contact_tests": 6714,
+          "min_tuck_mm": 41.6273,
+          "misses": []
+        }
+      },
+      "861": {
+        "start": 841,
+        "end": 936,
+        "leg_period": 25,
+        "body_period": 75,
+        "samples": 381,
+        "leg_pairs": 281,
+        "body_pairs": 81,
+        "leg_mm": 0.0,
+        "whole_mm": 0.0,
+        "independent_mm": 55.504215240478516,
+        "knit": {
+          "contact_tests": 762,
+          "min_tuck_mm": 39.7344,
+          "misses": []
+        }
+      },
+      "860": {
+        "start": 841,
+        "end": 936,
+        "leg_period": 25,
+        "body_period": 75,
+        "samples": 381,
+        "leg_pairs": 281,
+        "body_pairs": 81,
+        "leg_mm": 0.0,
+        "whole_mm": 0.0,
+        "independent_mm": 70.10560607910156,
+        "knit": {
+          "contact_tests": 762,
+          "min_tuck_mm": 42.8768,
+          "misses": []
+        }
+      },
+      "609": {
+        "start": 553,
+        "end": 840,
+        "leg_period": 24,
+        "body_period": 72,
+        "samples": 1149,
+        "leg_pairs": 1053,
+        "body_pairs": 861,
+        "leg_mm": 0.0,
+        "whole_mm": 0.00095367431640625,
+        "independent_mm": 41.027687072753906,
+        "knit": {
+          "contact_tests": 2298,
+          "min_tuck_mm": 39.7084,
+          "misses": []
+        }
+      },
+      "607": {
+        "start": 553,
+        "end": 840,
+        "leg_period": 26,
+        "body_period": 78,
+        "samples": 1149,
+        "leg_pairs": 1045,
+        "body_pairs": 837,
+        "leg_mm": 0.0,
+        "whole_mm": 0.0004915124736726284,
+        "independent_mm": 45.20964813232422,
+        "knit": null
+      }
+    },
+    "method": "Test the legs after one stride and the whole figure after three, in the moving coordinates of each of six people. Also check that the upper body varies across consecutive strides, and that the socks remain under the trouser hem on the five walkers in jeans. Fan 607 wears shorts. The time ranges and pairs tested are listed for each visitor."
+  }
+}

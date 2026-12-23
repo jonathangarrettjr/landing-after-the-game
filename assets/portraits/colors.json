@@ -1,0 +1,218 @@
+{
+  "m1": {
+    "source": "skins/young_caucasian_male/young_lightskinned_male_diffuse.png",
+    "cheek": [
+      238,
+      184,
+      151
+    ],
+    "forehead": [
+      237,
+      182,
+      146
+    ],
+    "neck": [
+      226,
+      170,
+      138
+    ]
+  },
+  "m2": {
+    "source": "skins/young_african_male/young_darkskinned_male_diffuse.png",
+    "cheek": [
+      93,
+      59,
+      40
+    ],
+    "forehead": [
+      87,
+      56,
+      39
+    ],
+    "neck": [
+      76,
+      48,
+      34
+    ]
+  },
+  "m3": {
+    "source": "skins/young_asian_male/young_lightskinned_male_diffuse3.png",
+    "cheek": [
+      213,
+      168,
+      141
+    ],
+    "forehead": [
+      211,
+      166,
+      136
+    ],
+    "neck": [
+      208,
+      171,
+      144
+    ]
+  },
+  "m4": {
+    "source": "skins/middleage_caucasian_male/middleage_lightskinned_male_diffuse.png",
+    "cheek": [
+      220,
+      171,
+      141
+    ],
+    "forehead": [
+      217,
+      169,
+      136
+    ],
+    "neck": [
+      212,
+      168,
+      137
+    ]
+  },
+  "m5": {
+    "source": "skins/middleage_african_male/middleage_darkskinned_male_diffuse.png",
+    "cheek": [
+      108,
+      63,
+      42
+    ],
+    "forehead": [
+      102,
+      60,
+      40
+    ],
+    "neck": [
+      90,
+      53,
+      35
+    ]
+  },
+  "m6": {
+    "source": "skins/young_caucasian_male2/young_lightskinned_male_diffuse2.png",
+    "cheek": [
+      213,
+      168,
+      141
+    ],
+    "forehead": [
+      211,
+      166,
+      136
+    ],
+    "neck": [
+      208,
+      171,
+      144
+    ]
+  },
+  "f1": {
+    "source": "skins/young_caucasian_female/young_lightskinned_female_diffuse.png",
+    "cheek": [
+      228,
+      189,
+      162
+    ],
+    "forehead": [
+      230,
+      192,
+      166
+    ],
+    "neck": [
+      218,
+      178,
+      149
+    ]
+  },
+  "f2": {
+    "source": "skins/young_african_female/young_darkskinned_female_diffuse.png",
+    "cheek": [
+      107,
+      61,
+      42
+    ],
+    "forehead": [
+      102,
+      59,
+      42
+    ],
+    "neck": [
+      102,
+      61,
+      43
+    ]
+  },
+  "f3": {
+    "source": "skins/young_asian_female/young_lightskinned_female_diffuse3.png",
+    "cheek": [
+      236,
+      187,
+      156
+    ],
+    "forehead": [
+      241,
+      198,
+      168
+    ],
+    "neck": [
+      223,
+      182,
+      148
+    ]
+  },
+  "f4": {
+    "source": "skins/middleage_caucasian_female/middleage_lightskinned_female_diffuse.png",
+    "cheek": [
+      224,
+      177,
+      149
+    ],
+    "forehead": [
+      219,
+      174,
+      144
+    ],
+    "neck": [
+      214,
+      170,
+      140
+    ]
+  },
+  "f5": {
+    "source": "skins/middleage_african_female/middleage_darkskinned_female_diffuse.png",
+    "cheek": [
+      108,
+      60,
+      40
+    ],
+    "forehead": [
+      105,
+      58,
+      39
+    ],
+    "neck": [
+      102,
+      57,
+      39
+    ]
+  },
+  "f6": {
+    "source": "skins/young_caucasian_female2/young_lightskinned_female_diffuse2.png",
+    "cheek": [
+      234,
+      183,
+      157
+    ],
+    "forehead": [
+      241,
+      195,
+      167
+    ],
+    "neck": [
+      222,
+      178,
+      149
+    ]
+  }
+}

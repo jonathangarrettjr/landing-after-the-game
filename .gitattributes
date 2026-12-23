@@ -1,0 +1,19 @@
+# Preserve the exact bytes in the source and sample manifests on every platform.
+* -text
+*.md diff
+*.py diff
+*.txt diff
+*.json diff
+*.csv diff
+*.svg diff
+*.obj diff
+*.ttf binary
+*.png binary
+*.jpg binary
+*.npz binary
+*.mp3 binary
+*.wav binary
+*.flac binary
+*.gz binary
+*.blend binary
+*.webp binary

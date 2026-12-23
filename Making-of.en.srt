@@ -1,0 +1,353 @@
+1
+00:00:00,540 --> 00:00:04,545
+For over 15 years, my friends and I
+went to the Georgia–Florida game.
+
+2
+00:00:04,820 --> 00:00:07,300
+After the game, we’d head here.
+
+3
+00:00:08,640 --> 00:00:11,110
+2018 was the last time
+we could make that walk
+
+4
+00:00:11,150 --> 00:00:14,260
+into the Jacksonville Landing
+after the game.
+
+5
+00:00:14,440 --> 00:00:16,780
+[The band gives way
+to soft keys and water]
+
+6
+00:00:18,350 --> 00:00:19,850
+I can still look at a picture.
+
+7
+00:00:19,890 --> 00:00:22,780
+What I miss is walking back in.
+
+8
+00:00:25,100 --> 00:00:27,190
+[Guitar and drums return]
+
+9
+00:00:27,400 --> 00:00:30,390
+So I asked AI to rebuild it in Blender.
+
+10
+00:00:33,340 --> 00:00:37,210
+The World’s Largest Outdoor Cocktail Party
+was the rivalry weekend.
+
+11
+00:00:37,250 --> 00:00:39,610
+The Landing hosted this celebration.
+
+12
+00:00:40,680 --> 00:00:42,780
+I found the band on the schedule.
+
+13
+00:00:42,820 --> 00:00:45,790
+What they actually played,
+I couldn’t tell you.
+
+14
+00:00:47,450 --> 00:00:51,580
+So I imagined the show with five musicians
+and an original score.
+
+15
+00:00:53,100 --> 00:00:55,200
+[A softer keyboard theme begins]
+
+16
+00:00:55,780 --> 00:00:58,100
+I wanted to see how far I could push Astra
+
+17
+00:00:58,140 --> 00:01:01,280
+in Persistent mode on my own RTX 3080.
+
+18
+00:01:05,560 --> 00:01:07,390
+I asked for a short walk.
+
+19
+00:01:07,550 --> 00:01:09,244
+Then I left the length open.
+
+20
+00:01:11,090 --> 00:01:13,800
+It grew into a two-minute,
+eight-second film.
+
+21
+00:01:18,830 --> 00:01:23,242
+The curve in the orange roof came from
+an aerial photo taken in 1987.
+
+22
+00:01:25,580 --> 00:01:27,550
+This is the view I wanted.
+
+23
+00:01:27,590 --> 00:01:30,780
+Up at the railing, looking past
+the band to the river.
+
+24
+00:01:33,560 --> 00:01:35,800
+I thought the signs blurred together here.
+
+25
+00:01:35,840 --> 00:01:39,010
+A summer photo showed
+I had the wrong sign.
+
+26
+00:01:41,580 --> 00:01:44,040
+I spotted a gap at the end of the bridge.
+
+27
+00:01:44,080 --> 00:01:46,430
+That last diagonal closes it.
+
+28
+00:01:48,640 --> 00:01:51,433
+All five flags catch the same breeze.
+
+29
+00:01:51,790 --> 00:01:55,130
+Watch the little delay
+from one to the next.
+
+30
+00:01:56,730 --> 00:02:00,795
+Before filling the courtyard,
+I wanted to get two people right.
+
+31
+00:02:02,270 --> 00:02:05,050
+[Footsteps and music on the riverwalk]
+
+32
+00:02:07,670 --> 00:02:09,428
+Think about holding a phone.
+
+33
+00:02:09,520 --> 00:02:11,340
+The agent checked every grip,
+
+34
+00:02:11,620 --> 00:02:14,463
+from the shoulder and wrist
+down to the fingertips.
+
+35
+00:02:15,470 --> 00:02:17,590
+[The crowd murmurs behind the music]
+
+36
+00:02:19,490 --> 00:02:23,725
+Add the band, and that’s
+1,121 people in the scene.
+
+37
+00:02:26,360 --> 00:02:29,360
+[Lead guitar over drums and bass]
+
+38
+00:02:31,680 --> 00:02:33,714
+This is one of my favorite parts.
+
+39
+00:02:33,910 --> 00:02:36,313
+The notes tell the fingers when to move.
+
+40
+00:02:37,510 --> 00:02:38,870
+Watch the bend,
+
+41
+00:02:39,910 --> 00:02:41,445
+then follow the bass.
+
+42
+00:02:42,330 --> 00:02:44,540
+[Guitar and bass come forward]
+
+43
+00:02:45,010 --> 00:02:46,950
+[A high guitar note bends upward]
+
+44
+00:02:49,320 --> 00:02:51,230
+[Two low A notes in quick succession]
+
+45
+00:02:54,190 --> 00:02:57,208
+So how long did those two minutes
+take to make?
+
+46
+00:02:57,350 --> 00:02:59,410
+[Crowd cheers]
+
+47
+00:03:00,060 --> 00:03:03,850
+More than five days, from my first prompt
+to the final check.
+
+48
+00:03:03,980 --> 00:03:06,550
+[Soft keys over a ticking rhythm]
+
+49
+00:03:07,620 --> 00:03:09,895
+The first estimate, 27 hours,
+
+50
+00:03:09,935 --> 00:03:12,269
+was for a single render pass.
+
+51
+00:03:14,710 --> 00:03:19,270
+Rendering just the frames I kept
+took 41 hours and 15 minutes.
+
+52
+00:03:21,830 --> 00:03:25,405
+Include the early versions and retakes,
+and that’s almost 90 hours.
+
+53
+00:03:25,445 --> 00:03:28,175
+Rendering took two thirds
+of the entire run.
+
+54
+00:03:31,370 --> 00:03:33,903
+Sometimes the agent paused
+while Blender worked.
+
+55
+00:03:33,943 --> 00:03:37,173
+That’s why you can’t just add sleep
+to render time.
+
+56
+00:03:38,400 --> 00:03:42,260
+Only 19 minutes of sleep time
+fell outside of rendering.
+
+57
+00:03:42,300 --> 00:03:46,500
+The logs group coding, reviews
+and tests together.
+
+58
+00:03:47,520 --> 00:03:49,499
+It felt like about a week’s allowance.
+
+59
+00:03:49,539 --> 00:03:51,469
+My usage reset halfway through the run
+
+60
+00:03:51,509 --> 00:03:55,019
+and I had other projects running,
+so I can’t be exact.
+
+61
+00:03:56,640 --> 00:03:59,540
+The finished packet fits in six gigabytes.
+
+62
+00:03:59,580 --> 00:04:01,370
+If I keep the working files too,
+
+63
+00:04:01,410 --> 00:04:04,420
+we’re looking at about 700 gigabytes.
+
+64
+00:04:05,100 --> 00:04:07,540
+I asked for more convincing fingers
+in this shot.
+
+65
+00:04:07,580 --> 00:04:11,870
+Redoing that 27-second walk
+took over nine hours.
+
+66
+00:04:12,600 --> 00:04:16,785
+This camera faced the other way,
+so I kept all six seconds.
+
+67
+00:04:18,620 --> 00:04:20,050
+The agent caught things, too.
+
+68
+00:04:20,090 --> 00:04:22,860
+See the leaves coming through the ceiling?
+
+69
+00:04:24,400 --> 00:04:27,609
+I told the agent to finish the gallery
+and stop.
+
+70
+00:04:29,570 --> 00:04:32,420
+The last frame came in at 3:22
+in the morning.
+
+71
+00:04:32,460 --> 00:04:35,500
+17 minutes later, the film was ready.
+
+72
+00:04:37,890 --> 00:04:40,280
+I kept adding requests as I went.
+
+73
+00:04:41,810 --> 00:04:46,435
+One detailed prompt at the start
+might have saved some of those retakes.
+
+74
+00:04:49,480 --> 00:04:52,210
+If you’re trying this,
+approve a preview first.
+
+75
+00:04:52,250 --> 00:04:55,340
+Set a limit and decide
+what “done” looks like.
+
+76
+00:04:56,090 --> 00:04:59,150
+[Guitar, bass and drums]
+
+77
+00:05:00,160 --> 00:05:02,005
+I’m sharing my prompt so other creators
+
+78
+00:05:02,045 --> 00:05:05,569
+can spend less time going back and forth
+with the model.
+
+79
+00:05:07,700 --> 00:05:10,100
+[Cheers grow louder]
+
+80
+00:05:12,400 --> 00:05:15,740
+[The last chord fades out]

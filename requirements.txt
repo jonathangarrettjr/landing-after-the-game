@@ -1,0 +1,8 @@
+# Standalone Python environment used for the score, edit, verification and source preparation.
+# Blender uses its own bundled Python and NumPy. Do not install these into Blender.
+numpy==2.5.5
+Pillow==13.0.0
+scipy==1.18.1
+soundfile==0.14.0
+imageio-ffmpeg==0.8.2
+opencv-python-headless==5.1.0.95

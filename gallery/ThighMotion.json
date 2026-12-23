@@ -1,0 +1,981 @@
+{
+ "reference_height_m": 1.78,
+ "subdivisions": 4,
+ "scope": "Two legs per person at whole and quarter frames, including the return to the first pose. The legs below skirts are separate. Measurements include the fabric at the knee on jeans and at the hem on shorts. All distances refer to figures scaled to a common standing height.",
+ "method": "At each sample, follow the mean radius and the longest opposing diameter from high on the thigh towards the knee. Each score is the largest widening after any preceding narrowing. Both sides of the leg contribute to a diameter. It need not equal twice the mean radius. A crease or an oblique cross section can raise it.",
+ "timing": "The last metric is the largest change in mean radius over one quarter frame, multiplied by four. Medians and percentiles are taken over the peak values for individual legs. The reported times identify a frame in Blender, including fractions. The cycle starts at frame 1. Additional takes use the times from the film.",
+ "openings": "Overlap is the depth of the hidden upper edge of the exposed leg. Side is its smallest margin inside a plane at the outer edge of the shorts. Clearance follows the skin through the end of the shorts. These checks sample the mesh and are not a guarantee against all contact.",
+ "cycle": {
+  "people": 1121,
+  "legs": 2242,
+  "leg_samples": 769922,
+  "by_cut": {
+   "drums": {
+    "legs": 2,
+    "leg_samples": 770,
+    "radius_mm": {
+     "largest": 2.00499,
+     "leg": "Live • Drums R",
+     "at": 88.0,
+     "median_of_peaks": 1.93341,
+     "p95_of_peaks": 1.99783
+    },
+    "diameter_mm": {
+     "largest": 11.3416,
+     "leg": "Live • Drums R",
+     "at": 88.25,
+     "median_of_peaks": 11.31444,
+     "p95_of_peaks": 11.33888
+    },
+    "max_mm_per_frame": {
+     "largest": 0.18984,
+     "leg": "Live • Drums R",
+     "at": 95.5,
+     "median_of_peaks": 0.14514,
+     "p95_of_peaks": 0.18537
+    }
+   },
+   "jeans": {
+    "legs": 1294,
+    "leg_samples": 445030,
+    "radius_mm": {
+     "largest": 0.68162,
+     "leg": "Fan  1096 • Sit R",
+     "at": 72.0,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 0.0
+    },
+    "diameter_mm": {
+     "largest": 6.4747,
+     "leg": "Fan  975 • Transit L",
+     "at": 14.5,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 3.2617
+    },
+    "max_mm_per_frame": {
+     "largest": 2.77826,
+     "leg": "Fan  150 • Dance L",
+     "at": 43.75,
+     "median_of_peaks": 0.08361,
+     "p95_of_peaks": 1.52466
+    }
+   },
+   "other": {
+    "legs": 180,
+    "leg_samples": 56900,
+    "radius_mm": {
+     "largest": 3.8109,
+     "leg": "Fan  667 • Lean R",
+     "at": 4.75,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 2.09687
+    },
+    "diameter_mm": {
+     "largest": 4.55693,
+     "leg": "Fan  389 • Cheer L",
+     "at": 11.0,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 4.4033
+    },
+    "max_mm_per_frame": {
+     "largest": 1.02273,
+     "leg": "Fan  334 • Cheer L",
+     "at": 36.0,
+     "median_of_peaks": 0.09318,
+     "p95_of_peaks": 0.75354
+    }
+   },
+   "shorts": {
+    "legs": 766,
+    "leg_samples": 267222,
+    "radius_mm": {
+     "largest": 4.37122,
+     "leg": "Fan  350 • Dance L",
+     "at": 13.75,
+     "median_of_peaks": 1.34625,
+     "p95_of_peaks": 1.57428
+    },
+    "diameter_mm": {
+     "largest": 10.92967,
+     "leg": "Fan  977 • Transit R",
+     "at": 16.0,
+     "median_of_peaks": 2.91919,
+     "p95_of_peaks": 5.11118
+    },
+    "max_mm_per_frame": {
+     "largest": 2.79505,
+     "leg": "Fan  527 • Dance R",
+     "at": 38.5,
+     "median_of_peaks": 0.05485,
+     "p95_of_peaks": 1.31844
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 14.61893,
+      "leg": "Fan  1078 • Sit R",
+      "at": 1.0
+     },
+     "side": {
+      "value": 8.00907,
+      "leg": "Fan  926 • Chat L",
+      "at": 40.0
+     },
+     "clearance": {
+      "value": 4.76406,
+      "leg": "Fan  561 • Cheer L",
+      "at": 14.5
+     }
+    }
+   }
+  },
+  "by_gesture": {
+   "bass": {
+    "legs": 2,
+    "leg_samples": 386,
+    "radius_mm": {
+     "largest": 0.06855,
+     "leg": "Live • Bass L",
+     "at": 6.25,
+     "median_of_peaks": 0.03427,
+     "p95_of_peaks": 0.06512
+    },
+    "diameter_mm": {
+     "largest": 1.05252,
+     "leg": "Live • Bass L",
+     "at": 6.25,
+     "median_of_peaks": 0.52626,
+     "p95_of_peaks": 0.99989
+    },
+    "max_mm_per_frame": {
+     "largest": 0.35779,
+     "leg": "Live • Bass R",
+     "at": 26.0,
+     "median_of_peaks": 0.30996,
+     "p95_of_peaks": 0.35301
+    }
+   },
+   "chat": {
+    "legs": 452,
+    "leg_samples": 156260,
+    "radius_mm": {
+     "largest": 2.15141,
+     "leg": "Fan  584 • Chat L",
+     "at": 72.5,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 1.42533
+    },
+    "diameter_mm": {
+     "largest": 6.95085,
+     "leg": "Fan  942 • Chat L",
+     "at": 53.5,
+     "median_of_peaks": 0.34561,
+     "p95_of_peaks": 3.63421
+    },
+    "max_mm_per_frame": {
+     "largest": 0.28351,
+     "leg": "Fan  787 • Chat L",
+     "at": 64.5,
+     "median_of_peaks": 0.07236,
+     "p95_of_peaks": 0.15365
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 27.03166,
+      "leg": "Fan  955 • Chat R",
+      "at": 35.25
+     },
+     "side": {
+      "value": 8.00907,
+      "leg": "Fan  926 • Chat L",
+      "at": 40.0
+     },
+     "clearance": {
+      "value": 4.7976,
+      "leg": "Fan  726 • Chat L",
+      "at": 6.75
+     }
+    }
+   },
+   "cheer": {
+    "legs": 260,
+    "leg_samples": 50476,
+    "radius_mm": {
+     "largest": 3.40464,
+     "leg": "Fan  310 • Cheer L",
+     "at": 12.5,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 2.02801
+    },
+    "diameter_mm": {
+     "largest": 7.95478,
+     "leg": "Fan  756 • Cheer L",
+     "at": 27.5,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 4.59781
+    },
+    "max_mm_per_frame": {
+     "largest": 2.5281,
+     "leg": "Fan  302 • Cheer L",
+     "at": 33.75,
+     "median_of_peaks": 0.91744,
+     "p95_of_peaks": 1.92995
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 21.78237,
+      "leg": "Fan  369 • Cheer R",
+      "at": 21.0
+     },
+     "side": {
+      "value": 8.01552,
+      "leg": "Fan  495 • Cheer L",
+      "at": 46.0
+     },
+     "clearance": {
+      "value": 4.76406,
+      "leg": "Fan  561 • Cheer L",
+      "at": 14.5
+     }
+    }
+   },
+   "clap": {
+    "legs": 78,
+    "leg_samples": 15054,
+    "radius_mm": {
+     "largest": 1.88212,
+     "leg": "Fan  032 • Clap L",
+     "at": 38.75,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 1.45789
+    },
+    "diameter_mm": {
+     "largest": 5.85154,
+     "leg": "Fan  503 • Clap L",
+     "at": 10.75,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 3.60269
+    },
+    "max_mm_per_frame": {
+     "largest": 0.32847,
+     "leg": "Fan  160 • Clap R",
+     "at": 36.0,
+     "median_of_peaks": 0.13493,
+     "p95_of_peaks": 0.27823
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 30.95753,
+      "leg": "Fan  431 • Clap L",
+      "at": 42.0
+     },
+     "side": {
+      "value": 9.54559,
+      "leg": "Fan  467 • Clap R",
+      "at": 32.0
+     },
+     "clearance": {
+      "value": 4.79978,
+      "leg": "Fan  503 • Clap R",
+      "at": 1.75
+     }
+    }
+   },
+   "dance": {
+    "legs": 166,
+    "leg_samples": 32342,
+    "radius_mm": {
+     "largest": 4.37122,
+     "leg": "Fan  350 • Dance L",
+     "at": 13.75,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 1.98188
+    },
+    "diameter_mm": {
+     "largest": 7.00005,
+     "leg": "Fan  183 • Dance R",
+     "at": 32.25,
+     "median_of_peaks": 1.59242,
+     "p95_of_peaks": 4.33133
+    },
+    "max_mm_per_frame": {
+     "largest": 2.79505,
+     "leg": "Fan  527 • Dance R",
+     "at": 38.5,
+     "median_of_peaks": 0.92717,
+     "p95_of_peaks": 2.05635
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 22.12559,
+      "leg": "Fan  255 • Dance R",
+      "at": 28.25
+     },
+     "side": {
+      "value": 8.39195,
+      "leg": "Fan  350 • Dance L",
+      "at": 25.25
+     },
+     "clearance": {
+      "value": 4.77413,
+      "leg": "Fan  013 • Dance R",
+      "at": 8.5
+     }
+    }
+   },
+   "drink": {
+    "legs": 366,
+    "leg_samples": 152238,
+    "radius_mm": {
+     "largest": 2.35077,
+     "leg": "Fan  379 • Drink L",
+     "at": 93.0,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 1.45978
+    },
+    "diameter_mm": {
+     "largest": 7.72458,
+     "leg": "Fan  315 • Drink L",
+     "at": 90.75,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 3.75913
+    },
+    "max_mm_per_frame": {
+     "largest": 0.25675,
+     "leg": "Fan  426 • Drink L",
+     "at": 75.25,
+     "median_of_peaks": 0.06867,
+     "p95_of_peaks": 0.14237
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 25.26668,
+      "leg": "Fan  953 • Drink R",
+      "at": 42.0
+     },
+     "side": {
+      "value": 8.07375,
+      "leg": "Fan  251 • Drink R",
+      "at": 6.25
+     },
+     "clearance": {
+      "value": 4.79922,
+      "leg": "Fan  1083 • Drink L",
+      "at": 42.0
+     }
+    }
+   },
+   "drums": {
+    "legs": 2,
+    "leg_samples": 770,
+    "radius_mm": {
+     "largest": 2.00499,
+     "leg": "Live • Drums R",
+     "at": 88.0,
+     "median_of_peaks": 1.93341,
+     "p95_of_peaks": 1.99783
+    },
+    "diameter_mm": {
+     "largest": 11.3416,
+     "leg": "Live • Drums R",
+     "at": 88.25,
+     "median_of_peaks": 11.31444,
+     "p95_of_peaks": 11.33888
+    },
+    "max_mm_per_frame": {
+     "largest": 0.18984,
+     "leg": "Live • Drums R",
+     "at": 95.5,
+     "median_of_peaks": 0.14514,
+     "p95_of_peaks": 0.18537
+    }
+   },
+   "guitar": {
+    "legs": 2,
+    "leg_samples": 770,
+    "radius_mm": {
+     "largest": 0.0,
+     "leg": "Live • Guitar R",
+     "at": 1.0,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 0.0
+    },
+    "diameter_mm": {
+     "largest": 4.72047,
+     "leg": "Live • Guitar R",
+     "at": 9.25,
+     "median_of_peaks": 3.39002,
+     "p95_of_peaks": 4.58742
+    },
+    "max_mm_per_frame": {
+     "largest": 0.30329,
+     "leg": "Live • Guitar R",
+     "at": 65.5,
+     "median_of_peaks": 0.29539,
+     "p95_of_peaks": 0.3025
+    }
+   },
+   "keys": {
+    "legs": 2,
+    "leg_samples": 386,
+    "radius_mm": {
+     "largest": 0.10408,
+     "leg": "Live • Keys L",
+     "at": 7.5,
+     "median_of_peaks": 0.05204,
+     "p95_of_peaks": 0.09888
+    },
+    "diameter_mm": {
+     "largest": 1.91435,
+     "leg": "Live • Keys R",
+     "at": 27.5,
+     "median_of_peaks": 1.90646,
+     "p95_of_peaks": 1.91356
+    },
+    "max_mm_per_frame": {
+     "largest": 0.44876,
+     "leg": "Live • Keys L",
+     "at": 27.75,
+     "median_of_peaks": 0.38372,
+     "p95_of_peaks": 0.44226
+    }
+   },
+   "lean": {
+    "legs": 82,
+    "leg_samples": 34314,
+    "radius_mm": {
+     "largest": 3.89792,
+     "leg": "Fan  627 • Lean R",
+     "at": 112.25,
+     "median_of_peaks": 1.24703,
+     "p95_of_peaks": 2.37801
+    },
+    "diameter_mm": {
+     "largest": 7.38842,
+     "leg": "Fan  880 • Lean R",
+     "at": 73.0,
+     "median_of_peaks": 2.36206,
+     "p95_of_peaks": 4.55693
+    },
+    "max_mm_per_frame": {
+     "largest": 0.03215,
+     "leg": "Fan  632 • Lean R",
+     "at": 71.5,
+     "median_of_peaks": 0.01164,
+     "p95_of_peaks": 0.02201
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 24.02054,
+      "leg": "Fan  641 • Lean R",
+      "at": 4.75
+     },
+     "side": {
+      "value": 10.443,
+      "leg": "Fan  770 • Lean R",
+      "at": 116.0
+     },
+     "clearance": {
+      "value": 4.79992,
+      "leg": "Fan  627 • Lean R",
+      "at": 53.25
+     }
+    }
+   },
+   "phone": {
+    "legs": 254,
+    "leg_samples": 107934,
+    "radius_mm": {
+     "largest": 2.53727,
+     "leg": "Fan  857 • Phone R",
+     "at": 1.0,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 1.5917
+    },
+    "diameter_mm": {
+     "largest": 6.41907,
+     "leg": "Fan  189 • Phone L",
+     "at": 52.25,
+     "median_of_peaks": 1.34817,
+     "p95_of_peaks": 3.69081
+    },
+    "max_mm_per_frame": {
+     "largest": 0.24493,
+     "leg": "Fan  962 • Phone L",
+     "at": 25.75,
+     "median_of_peaks": 0.0554,
+     "p95_of_peaks": 0.12015
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 26.62995,
+      "leg": "Fan  852 • Phone R",
+      "at": 32.25
+     },
+     "side": {
+      "value": 8.03198,
+      "leg": "Fan  597 • Phone R",
+      "at": 82.0
+     },
+     "clearance": {
+      "value": 4.79714,
+      "leg": "Fan  962 • Phone R",
+      "at": 6.25
+     }
+    }
+   },
+   "sit": {
+    "legs": 90,
+    "leg_samples": 36554,
+    "radius_mm": {
+     "largest": 1.28508,
+     "leg": "Fan  1078 • Sit R",
+     "at": 109.5,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 1.20858
+    },
+    "diameter_mm": {
+     "largest": 6.33697,
+     "leg": "Fan  1072 • Sit R",
+     "at": 7.5,
+     "median_of_peaks": 2.5066,
+     "p95_of_peaks": 4.90499
+    },
+    "max_mm_per_frame": {
+     "largest": 0.04187,
+     "leg": "Fan  1097 • Sit L",
+     "at": 4.5,
+     "median_of_peaks": 0.0264,
+     "p95_of_peaks": 0.03753
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 14.61893,
+      "leg": "Fan  1078 • Sit R",
+      "at": 1.0
+     },
+     "side": {
+      "value": 8.72067,
+      "leg": "Fan  1078 • Sit L",
+      "at": 1.0
+     },
+     "clearance": {
+      "value": 7.30076,
+      "leg": "Fan  1078 • Sit L",
+      "at": 109.5
+     }
+    }
+   },
+   "transit": {
+    "legs": 72,
+    "leg_samples": 12104,
+    "radius_mm": {
+     "largest": 1.93922,
+     "leg": "Fan  977 • Transit R",
+     "at": 19.25,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 1.29859
+    },
+    "diameter_mm": {
+     "largest": 10.92967,
+     "leg": "Fan  977 • Transit R",
+     "at": 16.0,
+     "median_of_peaks": 1.29771,
+     "p95_of_peaks": 4.90848
+    },
+    "max_mm_per_frame": {
+     "largest": 2.30517,
+     "leg": "Fan  610 • Transit R",
+     "at": 3.75,
+     "median_of_peaks": 1.32507,
+     "p95_of_peaks": 1.84743
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 20.5132,
+      "leg": "Fan  982 • Transit L",
+      "at": 9.0
+     },
+     "side": {
+      "value": 8.48675,
+      "leg": "Fan  982 • Transit R",
+      "at": 19.5
+     },
+     "clearance": {
+      "value": 4.80875,
+      "leg": "Fan  977 • Transit R",
+      "at": 1.0
+     }
+    }
+   },
+   "vocal": {
+    "legs": 2,
+    "leg_samples": 1538,
+    "radius_mm": {
+     "largest": 0.03483,
+     "leg": "Live • Vocal R",
+     "at": 51.75,
+     "median_of_peaks": 0.01741,
+     "p95_of_peaks": 0.03309
+    },
+    "diameter_mm": {
+     "largest": 1.39034,
+     "leg": "Live • Vocal R",
+     "at": 51.75,
+     "median_of_peaks": 1.26072,
+     "p95_of_peaks": 1.37738
+    },
+    "max_mm_per_frame": {
+     "largest": 0.48214,
+     "leg": "Live • Vocal R",
+     "at": 118.5,
+     "median_of_peaks": 0.47803,
+     "p95_of_peaks": 0.48173
+    }
+   },
+   "watch": {
+    "legs": 412,
+    "leg_samples": 168796,
+    "radius_mm": {
+     "largest": 2.10344,
+     "leg": "Fan  423 • Watch R",
+     "at": 56.0,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 1.4425
+    },
+    "diameter_mm": {
+     "largest": 5.85493,
+     "leg": "Fan  786 • Watch R",
+     "at": 57.5,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 3.62794
+    },
+    "max_mm_per_frame": {
+     "largest": 0.22296,
+     "leg": "Fan  573 • Watch L",
+     "at": 40.0,
+     "median_of_peaks": 0.06613,
+     "p95_of_peaks": 0.14002
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 25.5607,
+      "leg": "Fan  078 • Watch L",
+      "at": 39.75
+     },
+     "side": {
+      "value": 8.32835,
+      "leg": "Fan  219 • Watch R",
+      "at": 18.5
+     },
+     "clearance": {
+      "value": 4.79718,
+      "leg": "Fan  095 • Watch L",
+      "at": 49.0
+     }
+    }
+   }
+  }
+ },
+ "entrance": {
+  "people": 5,
+  "legs": 10,
+  "leg_samples": 14250,
+  "by_cut": {
+   "jeans": {
+    "legs": 8,
+    "leg_samples": 11400,
+    "radius_mm": {
+     "largest": 0.92784,
+     "leg": "Fan  975 • Transit L",
+     "at": 1071.75,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 0.88318
+    },
+    "diameter_mm": {
+     "largest": 10.55402,
+     "leg": "Fan  975 • Transit L",
+     "at": 1071.0,
+     "median_of_peaks": 2.52462,
+     "p95_of_peaks": 10.39338
+    },
+    "max_mm_per_frame": {
+     "largest": 4.00113,
+     "leg": "Fan  975 • Transit L",
+     "at": 1072.5,
+     "median_of_peaks": 2.49284,
+     "p95_of_peaks": 3.92435
+    }
+   },
+   "shorts": {
+    "legs": 2,
+    "leg_samples": 2850,
+    "radius_mm": {
+     "largest": 4.15936,
+     "leg": "Fan  977 • Transit L",
+     "at": 1047.75,
+     "median_of_peaks": 3.89207,
+     "p95_of_peaks": 4.13263
+    },
+    "diameter_mm": {
+     "largest": 16.94716,
+     "leg": "Fan  977 • Transit R",
+     "at": 1122.0,
+     "median_of_peaks": 14.32102,
+     "p95_of_peaks": 16.68455
+    },
+    "max_mm_per_frame": {
+     "largest": 2.93267,
+     "leg": "Fan  977 • Transit R",
+     "at": 1122.5,
+     "median_of_peaks": 2.485,
+     "p95_of_peaks": 2.8879
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 27.61175,
+      "leg": "Fan  977 • Transit L",
+      "at": 1110.5
+     },
+     "side": {
+      "value": 9.55784,
+      "leg": "Fan  977 • Transit R",
+      "at": 1078.5
+     },
+     "clearance": {
+      "value": 4.8087,
+      "leg": "Fan  977 • Transit R",
+      "at": 1081.0
+     }
+    }
+   }
+  },
+  "by_gesture": {
+   "transit": {
+    "legs": 10,
+    "leg_samples": 14250,
+    "radius_mm": {
+     "largest": 4.15936,
+     "leg": "Fan  977 • Transit L",
+     "at": 1047.75,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 3.9188
+    },
+    "diameter_mm": {
+     "largest": 16.94716,
+     "leg": "Fan  977 • Transit R",
+     "at": 1122.0,
+     "median_of_peaks": 3.4085,
+     "p95_of_peaks": 14.58364
+    },
+    "max_mm_per_frame": {
+     "largest": 4.00113,
+     "leg": "Fan  975 • Transit L",
+     "at": 1072.5,
+     "median_of_peaks": 2.49284,
+     "p95_of_peaks": 3.90242
+    },
+    "minimum_mm": {
+     "overlap": {
+      "value": 27.61175,
+      "leg": "Fan  977 • Transit L",
+      "at": 1110.5
+     },
+     "side": {
+      "value": 9.55784,
+      "leg": "Fan  977 • Transit R",
+      "at": 1078.5
+     },
+     "clearance": {
+      "value": 4.8087,
+      "leg": "Fan  977 • Transit R",
+      "at": 1081.0
+     }
+    }
+   }
+  }
+ },
+ "encore": {
+  "people": 5,
+  "legs": 10,
+  "leg_samples": 15330,
+  "by_cut": {
+   "drums": {
+    "legs": 2,
+    "leg_samples": 3066,
+    "radius_mm": {
+     "largest": 2.00666,
+     "leg": "Live • Drums R",
+     "at": 2776.0,
+     "median_of_peaks": 1.93425,
+     "p95_of_peaks": 1.99942
+    },
+    "diameter_mm": {
+     "largest": 11.35947,
+     "leg": "Live • Drums R",
+     "at": 2799.25,
+     "median_of_peaks": 11.32338,
+     "p95_of_peaks": 11.35586
+    },
+    "max_mm_per_frame": {
+     "largest": 0.3356,
+     "leg": "Live • Drums R",
+     "at": 2928.5,
+     "median_of_peaks": 0.21802,
+     "p95_of_peaks": 0.32384
+    }
+   },
+   "jeans": {
+    "legs": 8,
+    "leg_samples": 12264,
+    "radius_mm": {
+     "largest": 0.10408,
+     "leg": "Live • Keys L",
+     "at": 2695.5,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 0.09164
+    },
+    "diameter_mm": {
+     "largest": 4.72047,
+     "leg": "Live • Guitar R",
+     "at": 2697.25,
+     "median_of_peaks": 1.64445,
+     "p95_of_peaks": 3.78915
+    },
+    "max_mm_per_frame": {
+     "largest": 0.48214,
+     "leg": "Live • Vocal R",
+     "at": 2806.5,
+     "median_of_peaks": 0.33823,
+     "p95_of_peaks": 0.47927
+    }
+   }
+  },
+  "by_gesture": {
+   "bass": {
+    "legs": 2,
+    "leg_samples": 3066,
+    "radius_mm": {
+     "largest": 0.06855,
+     "leg": "Live • Bass L",
+     "at": 2694.25,
+     "median_of_peaks": 0.03427,
+     "p95_of_peaks": 0.06512
+    },
+    "diameter_mm": {
+     "largest": 1.05252,
+     "leg": "Live • Bass L",
+     "at": 2694.25,
+     "median_of_peaks": 0.52626,
+     "p95_of_peaks": 0.99989
+    },
+    "max_mm_per_frame": {
+     "largest": 0.35779,
+     "leg": "Live • Bass R",
+     "at": 2714.0,
+     "median_of_peaks": 0.30996,
+     "p95_of_peaks": 0.35301
+    }
+   },
+   "drums": {
+    "legs": 2,
+    "leg_samples": 3066,
+    "radius_mm": {
+     "largest": 2.00666,
+     "leg": "Live • Drums R",
+     "at": 2776.0,
+     "median_of_peaks": 1.93425,
+     "p95_of_peaks": 1.99942
+    },
+    "diameter_mm": {
+     "largest": 11.35947,
+     "leg": "Live • Drums R",
+     "at": 2799.25,
+     "median_of_peaks": 11.32338,
+     "p95_of_peaks": 11.35586
+    },
+    "max_mm_per_frame": {
+     "largest": 0.3356,
+     "leg": "Live • Drums R",
+     "at": 2928.5,
+     "median_of_peaks": 0.21802,
+     "p95_of_peaks": 0.32384
+    }
+   },
+   "guitar": {
+    "legs": 2,
+    "leg_samples": 3066,
+    "radius_mm": {
+     "largest": 0.0,
+     "leg": "Live • Guitar R",
+     "at": 2689.0,
+     "median_of_peaks": 0.0,
+     "p95_of_peaks": 0.0
+    },
+    "diameter_mm": {
+     "largest": 4.72047,
+     "leg": "Live • Guitar R",
+     "at": 2697.25,
+     "median_of_peaks": 3.39002,
+     "p95_of_peaks": 4.58742
+    },
+    "max_mm_per_frame": {
+     "largest": 0.30329,
+     "leg": "Live • Guitar R",
+     "at": 2753.5,
+     "median_of_peaks": 0.29539,
+     "p95_of_peaks": 0.3025
+    }
+   },
+   "keys": {
+    "legs": 2,
+    "leg_samples": 3066,
+    "radius_mm": {
+     "largest": 0.10408,
+     "leg": "Live • Keys L",
+     "at": 2695.5,
+     "median_of_peaks": 0.05204,
+     "p95_of_peaks": 0.09888
+    },
+    "diameter_mm": {
+     "largest": 1.91435,
+     "leg": "Live • Keys R",
+     "at": 2715.5,
+     "median_of_peaks": 1.90646,
+     "p95_of_peaks": 1.91356
+    },
+    "max_mm_per_frame": {
+     "largest": 0.44876,
+     "leg": "Live • Keys L",
+     "at": 2715.75,
+     "median_of_peaks": 0.38372,
+     "p95_of_peaks": 0.44226
+    }
+   },
+   "vocal": {
+    "legs": 2,
+    "leg_samples": 3066,
+    "radius_mm": {
+     "largest": 0.03483,
+     "leg": "Live • Vocal R",
+     "at": 2739.75,
+     "median_of_peaks": 0.01741,
+     "p95_of_peaks": 0.03309
+    },
+    "diameter_mm": {
+     "largest": 1.39034,
+     "leg": "Live • Vocal R",
+     "at": 2739.75,
+     "median_of_peaks": 1.26072,
+     "p95_of_peaks": 1.37738
+    },
+    "max_mm_per_frame": {
+     "largest": 0.48214,
+     "leg": "Live • Vocal R",
+     "at": 2806.5,
+     "median_of_peaks": 0.47803,
+     "p95_of_peaks": 0.48173
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Anton-Regular.ttf",
+    "sha": "4d65707db9d8663ccfa99cd28cd3a4e0025be178",
+    "source": "https://github.com/google/fonts/blob/main/ofl/anton/Anton-Regular.ttf"
+  },
+  {
+    "name": "Lato-Bold.ttf",
+    "sha": "1d23c7066e095b5bff2c373d4064dc4f33659783",
+    "source": "https://github.com/google/fonts/blob/main/ofl/lato/Lato-Bold.ttf"
+  },
+  {
+    "name": "Lato-Regular.ttf",
+    "sha": "0f3d0f837d24834b9b5b0a6b735459c56f5e75c3",
+    "source": "https://github.com/google/fonts/blob/main/ofl/lato/Lato-Regular.ttf"
+  },
+  {
+    "name": "CrimsonText-Bold.ttf",
+    "sha": "c3beabbda3f1601d293e5cd9587ed3ac3689f103",
+    "source": "https://github.com/google/fonts/blob/main/ofl/crimsontext/CrimsonText-Bold.ttf"
+  },
+  {
+    "name": "anton_OFL.txt",
+    "sha": "93feddee37145696e123ea65a6772cab09663f9e",
+    "source": "https://github.com/google/fonts/blob/main/ofl/anton/OFL.txt"
+  },
+  {
+    "name": "lato_OFL.txt",
+    "sha": "98383e3d835a5c5aea988a74b569193a30dcbcec",
+    "source": "https://github.com/google/fonts/blob/main/ofl/lato/OFL.txt"
+  },
+  {
+    "name": "crimsontext_OFL.txt",
+    "sha": "84999a13b43a815fe6830a752f49350b65a5f6aa",
+    "source": "https://github.com/google/fonts/blob/main/ofl/crimsontext/OFL.txt"
+  },
+  {
+    "name": "CrimsonText-Regular.ttf",
+    "sha": "6b474728a9a499233959959fb7d370df97733450",
+    "source": "https://github.com/google/fonts/blob/main/ofl/crimsontext/CrimsonText-Regular.ttf"
+  }
+]

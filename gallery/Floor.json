@@ -1,0 +1,96 @@
+{
+  "fittings": {
+    "bass": {
+      "amp_contacts": [
+        149,
+        148
+      ],
+      "connector_contacts": 278,
+      "flex_entry": [
+        [
+          70,
+          2.4533
+        ],
+        [
+          61,
+          2.1242
+        ]
+      ],
+      "modified": 536,
+      "ordered_groups": [
+        "Case, jacks and strain relief",
+        "Drive",
+        "Delay",
+        "Compressor",
+        "Tuner",
+        "Short patch leads",
+        "Leads to the patch rail"
+      ],
+      "supports_mm": [
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        0.0
+      ]
+    },
+    "guitar": {
+      "amp_contacts": [
+        147,
+        148
+      ],
+      "connector_contacts": 284,
+      "flex_entry": [
+        [
+          70,
+          2.4529
+        ],
+        [
+          61,
+          2.1241
+        ]
+      ],
+      "modified": 536,
+      "ordered_groups": [
+        "Case, jacks and strain relief",
+        "Drive",
+        "Delay",
+        "Compressor",
+        "Tuner",
+        "Short patch leads",
+        "Leads to the patch rail"
+      ],
+      "supports_mm": [
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "players": {
+    "bass": {
+      "contact_count": 0,
+      "contact_frames": [],
+      "maximum_low_width_mm": 252.61,
+      "maximum_toe_y_mm": 243.861,
+      "minimum_tread_mm": 0.815,
+      "poses": 2688
+    },
+    "guitar": {
+      "contact_count": 0,
+      "contact_frames": [],
+      "maximum_low_width_mm": 248.189,
+      "maximum_toe_y_mm": 218.774,
+      "minimum_tread_mm": 1.088,
+      "poses": 2688
+    }
+  },
+  "samples_per_frame": 4,
+  "version": "5.3.1"
+}

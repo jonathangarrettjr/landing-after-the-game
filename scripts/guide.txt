@@ -1,0 +1,212 @@
+THE LANDING AFTER THE GAME
+Jacksonville    /    October 27, 2018    /    Studio edition
+
+The file opens on the upper balcony at frame 1804. F12 renders the
+active camera. The viewport opens in solid colors for easier editing.
+Play the finished MP4 for the graded 24 fps version with sound.
+
+01   Film
+   Shift + Left Arrow goes to the river at frame 1. Space plays.
+   Home over the Timeline fits the full run. Type a frame in its
+   current-frame field to jump to a shot. Markers switch cameras.
+   The full 128-second stereo mix starts at frame 1 in the Sequencer.
+   Footsteps follow the closest walkers as they pass the camera.
+   For new footsteps after changing a walk, run the audit command
+   in Source and compare work/heel-marks.json with scripts/steps.json.
+   Rerender the sound mix after updating the cue sheet.
+   Audio Sync may skip viewport frames to stay with the score.
+
+02   Photographs
+   Use the scene selector at the upper right to switch timelines.
+   Set the exact frame listed below. F12 makes a clean 16-bit still.
+   The two scenes share the sets, lighting, cast and materials.
+   Save a copy before changing geometry.
+
+Workspaces
+   Grand Tour    Camera view. Numpad 0 toggles free navigation.
+   Site          Orthographic view of the roof and riverfront.
+   Proofs        Choose one of four finished prints in the image list.
+   Notes         The shooting guide, historical references and font licenses.
+
+Editing
+   Use the viewport header to switch on overlays and gizmos.
+   Use 00a for film rigs. Dolly controls placement. Aim controls
+   direction and, where enabled, focus. The lens has its own keys.
+   In shots 16–18 move the focus empty to shift the sharpest plane.
+   On rigs 16 and 17 it follows Aim and keeps your local offset.
+   The guitar bend opens shot 16. Shot 17 starts at the bass pickups
+   and cuts to drums on the snare at 2797. Preserve the two keys
+   between 2796 and 2797 to keep a clean cut with motion blur.
+   Shots 07–09 and 13–15 use matched keys through the transitions.
+   The 00 collection holds the 18 still cameras.
+   Collections 01–07 contain the riverfront and building.
+   Select a roof wedge and edit the Radial bays modifier to change its
+   number of bays. Its Axis empty sets their angle. A Rail bay moves a
+   whole section. Edit its posts and balusters in the modifier stack.
+   Seats and columns share data. Edit Mode updates every linked copy.
+   Use Object > Relations > Make Single User to change only one.
+
+Cast and animation
+   Search for Live in the Outliner to find the band in 08. Each person
+   has an editable mesh and absolute shape keys. The Evaluation Time
+   curve cycles the keys. People entering a shot also have location
+   and visibility keys. Check Role, Gait period and Performance period
+   in the mesh object's Custom Properties. Three strides form one
+   longer acting loop for six people along the courtyard approach.
+   For the detailed crowd hands, open the Finish / fingers
+   modifiers on the fan. Gesture selects the hand shape. Turn
+   adjusts wrist rotation. Phase changes the time of the flex.
+   The control mesh is underneath. Phone, cup and instrument
+   grips have their own animation in the character's shape keys.
+   08a holds 26 joint rigs, including the five performers. Select a
+   Rig, enable overlays and use Pose Mode. Rigs carry the joint curves.
+   Their meshes retain the Armature modifier. Absolute shape keys hold
+   secondary movement, including fabric, hair and facial expression.
+   Placement finish records small group spacing edits in X and Y
+   metres and degrees of turn. These values are notes for rebuilding.
+   To change spacing, move the figure in Object Mode.
+   For a walking rig use its Track parent to move the entire route.
+   Eighteen walkers have shoe correction curves. Try Fans 860 and 861
+   at frame 875 on the west promenade, or Fan 613 at frame 2155.
+   The Footing modifiers hold the shoes during weight transfer.
+   Paint Plant.L or Plant.R to soften the correction up the calf.
+   Each axis has its own cyclic Strength curve in the Graph Editor.
+   A second group of six walkers looks across the promenade.
+   Search for Glance in the Outliner. Each empty turns and nods
+   over three strides. Its Hook on the walker uses the vertex group
+   Eyeline and throat. Edit the empty's quaternion and position keys
+   together to keep the motion centered inside the neck. Mute Look
+   in the modifier stack to compare against the original head pose.
+   Fans 975–979 have individually timed stair contacts. In their rigs,
+   "Stair contacts" lists the three footfalls. Change the track height
+   and the Thigh, Shin and Foot keys together when moving the steps.
+   For the switchback stairs, search for Scissor stair. Twenty-one
+   people have Tread stance values. Both shoes fit on one step.
+   Move the person in Object Mode when changing their position.
+   For a performer move the stage parent to keep the instruments aligned.
+   The instruments have separate controls and animation. Stick tips,
+   keyboard notes and hand grips share cues in the stage script.
+   Select a hand region to inspect its finger shapes. Adjust the
+   forearm and hand bones for placement, then refine a shape key
+   for a particular moment. Individual fingers use corrective shapes.
+   Select | groups isolate clothing, limbs and features in Edit Mode.
+   On the band, Finish / playing hands adds surface detail after
+   posing. Detail | Thenar and Detail | Tendons are paintable masks.
+   On Live • Vocal, the Carpal arch group controls where the wrist
+   fills out as the microphone rises. Tune the strength in Finish /
+   wrist volume. Check the movement between frames 2868 and 2916.
+   Finish / soften locks rounds the moving hair on three performers.
+   On the three long jackets, adjust Finish / ease the elbow to
+   control the folds at the joint. Set stitch length in the Double
+   needle shader group. Sleeve coordinates are in millimetres.
+   Buttons and belt studs move with their cloth in the shape keys.
+   Stage portrait stores pigment in RGB. Its alpha channel controls
+   the gloss along the lids and lips. The apron bounce area light
+   gives the eyes and the microphone hand a soft return.
+   On guitar and bass, fine hardware is a child of the instrument.
+   To edit the keyboard, search for Band | piano note. Each white
+   key rotates on its hinge. The Play / traverse modifiers adjust
+   the pianist's reach. Check hand height at the lowest key position.
+   For the drums, search for Band | kick pedal, Band | hat pedal
+   and Band | felt beater. Foot constraints and Hook modifiers
+   follow the boards. Kick accents span all 3,072 frames.
+   At frame 2868, inspect Band | vocal articulation. The lower
+   teeth and tongue share the vocalist's rig. Keep their shape
+   timing aligned with the face when changing the expression.
+
+   At 2689 the guitarist strikes a high E. Watch the third finger
+   bend the top string, then scrub to 2701 for the next note. The
+   bassist alternates index and middle over the pickups. At 2794,
+   leave the camera view to inspect the other hand. The little
+   finger frets the lowest string at the tenth fret.
+   The hand choreography follows the lead line and bass from the
+   original score at frames 2401 to 3072. The fourteen bars cycle
+   in earlier views. E A D G B E and B E A D are inferred tunings.
+   Upper arm, Forearm and Hand on each side carry the major arcs.
+   Performance / fingerwork adds the finer movements before skinning.
+   To edit a single cue, search for Phrasing in the Outliner. The two
+   hidden meshes hold displacement vectors, in metres. Their vertex
+   order matches the Fretwork point indices on each Live mesh.
+   Use the shape key named with the cue frame for a small offset.
+   Check the half-frame key on either side for the transition.
+   For string position edit the matching key under playing strings.
+   From the source kit, change the fingering or joint paths in
+   scripts/fretwork.py to regenerate a longer phrase. The fingers
+   use corrective shapes. Keep both key sequences and the armature
+   curves in sync, including the closing key at the loop boundary.
+   The shirts on Live • Guitar and Live • Vocal use two front panels.
+   If changing the jacket keys, check the center seam during the lean
+   around frame 2873 and the six buttons under the guitar strap.
+
+   Search for Fan  421 and Fan  195 to inspect the cheering motion.
+   Try frames 25 and 41 with the camera view turned off. These fans
+   lift their heels and keep their weight on the fronts of the shoes.
+   The Heel rise property identifies all 52 fans with this movement.
+   For those people the two ankle angles, heel heights and bend of
+   the sole are stored inside the absolute shape keys.
+
+   Fans 613 and 614 are the pair in the separate Two Fans project.
+   Swept forelocks identifies the 75 fans with newly shaped tips.
+   Their shoulder-length locks move with the pose keys. Compare
+   the cheering fan 218 with fan 441, who holds up a phone.
+   Fine hairline marks the short strands at the temples. They move
+   with the head. The long hair on Fan 616 follows both Head and
+   Spine. Keep their weights normalized when shaping the ends.
+   On Fan 864, Hand.R turns around the cup. The forearm follows
+   the elbow. In Edit Mode, Select | Arm.R includes the cup. Preserve
+   the weights on the cup and leave the armature modifier active.
+   The other 276 grips are part of their wearers' shape keys.
+   Look for Hood seam on the 34 drawstring hoodies. The folded
+   fabric meets the base of the collar rib across the back. There
+   are nine matching points in the two pieces. To edit the join,
+   move both sets of points together. Armhole marks the sleeveless
+   tops with continuous shoulder and upper arm surfaces.
+   Look for Lower panels in Custom Properties to see the shirt cut.
+   Tailoring carries the lettering and fabric maps. On a detailed
+   jersey, Seam tension carries the ridges on the body and sleeves.
+   Edit this second UV map to move a fold while leaving the number
+   in place. The two sides of the fly share weights on the rigged
+   trousers. Keep both rows together when fitting a new stride.
+   The Shin cut property marks the revised trouser legs. To edit
+   their fall over the shoes use Select | Leg.L and Select | Leg.R.
+   The final three rings belong to the sock. Keep the sock inside
+   the leather lining, especially with the toe pointed downward.
+   Rail clearance records small changes in the standing positions
+   beside columns and handrails. The main walk paths are unchanged.
+   Gallery heads are parented to individual bodies and share face data.
+   To move one with the body, select the Fan object above its Head.
+   For a single-user head, click the user count by the mesh name.
+   Gallery portraits share a matched edge with the torso. The Hook
+   named Fitted to head carries the Neck join vertices and the cap.
+   Keep both sides of this edge together when editing the neckline.
+   The six riders use the same step phase as the moving cleats. Slide
+   each rider's entire action by 20 frames to move one step.
+
+Waterfront
+   In 03, the Koja diamond, fascia and separate text objects reproduce
+   the old sign. The business had closed by the time of the game.
+   In 16a, select the parent empty to move one of the buildings
+   west of Hogan Street. Office floors are Array modifiers. The
+   window lights are separate. Both rooftop signs on the CSX
+   building are editable text. The 16a fronts are for distant views.
+   In 15, the north and south portals finish the Main Street Bridge.
+   Search for Alsop to find its three spans or select Span to move them.
+   Roads ashore are separate scenery. The span is shown closed to boats.
+   Search for River breeze to find the five flags. Each has an 8 s
+   absolute shape key cycle. Keep the first column at the hoist when
+   changing a fold. The two extra poses after 192 soften the loop.
+   Search for Guest berth and Moorings to find the six tied boats.
+   Each pair of lines follows the boat with Hook modifiers. The other
+   ends stay on the pier. To move a berth, move both ends together.
+
+Rendering
+   Blocks of repeated fittings are combined. In Edit Mode, hover over
+   a connected piece and press L to select it.
+   Set Cycles to your GPU or CPU. For drafts reduce the Output scale
+   to 25 percent. Use 100 percent for native 3840 × 2160.
+   The film render writes image frames. Finishing, titles
+   and MP4 sound encoding are separate steps in the scripts folder.
+   All fonts, surface maps, proofs and audio are packed. No add-on needed.
+   By default this edition omits your computer's file path and date
+   from the saved image metadata. Check Output > Metadata before
+   publishing renders made with changed settings.

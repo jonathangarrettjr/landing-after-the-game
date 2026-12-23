@@ -1,0 +1,40 @@
+# Master scene assembly. All paths relative to this file.
+def optional(name):
+    loadfile(name+'.py')
+def unit(name,code):
+    collection(name)
+    optional(code);flush()
+loadfile('fabric.py')
+loadfile('fittings.py')
+loadfile('components.py')
+unit('01   •   St Johns and docks','shoreline')
+unit('02   •   Orange roofs and clerestories','roofs')
+unit('02b  •   Service facades and trim','upkeep')
+unit('03   •   River pavilions','pavilions')
+unit('04   •   Courtyard and galleries','gallery')
+unit('05   •   Independent Drive','entry2018')
+unit('06   •   Atrium and escalators','inside')
+unit('07   •   Food hall','food')
+if 'shell' not in arg:
+    unit('08   •   Sleiman stage and band','concert')
+    unit('09   •   Saturday crowd','audience')
+    unit('10   •   Riverwalk and palms','waterfront')
+    unit('10a  •   Georgia vs Florida weekend','saturday')
+    unit('10b  •   On the stairs and in the food hall','mezzanine')
+    unit('10c  •   West promenade','terrace')
+unit('11   •   Marina','fleet')
+collection('14   •   Downtown')
+loadfile('city.py')
+city();flush()
+unit('18   •   Streets and ramps','streets')
+unit('19   •   Downtown trees','groves')
+unit('20   •   Traffic','traffic')
+unit('20b  •   Downtown lights','skyline')
+unit('21   •   Night','lighting')
+collection('00   •   Photography')
+cams=[camera('01    Southbank',(58,-423,34),(21,0,42),38),camera('02    Independent Drive',EP(-2,103,1.68),EP(-1,76,5.27),23),camera('03    Balcony',(-17,19.24,6.88),(1.4,-11.8,-.8),18.6),camera('04    Duval aerial',(-57,-243,144),(0,21,18),39)]
+s.camera=cams[2]
+if 'shell' not in arg:
+    loadfile('marks.py')
+    rig_all()
+if 'preview' not in arg:loadfile('master.py')

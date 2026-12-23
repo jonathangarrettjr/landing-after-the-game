@@ -1,0 +1,25 @@
+{
+  "frames": 172,
+  "sample_frames": [
+    21,
+    192
+  ],
+  "samples_along_one_post": 61,
+  "north_approach_missing": 0,
+  "min_excess_blue": 75,
+  "sign_dip": {
+    "east": {
+      "minimum": 85.8,
+      "median_sample": 92.23,
+      "at_frame": 186
+    },
+    "west": {
+      "minimum": 70.73,
+      "median_sample": 76.38,
+      "at_frame": 151
+    }
+  },
+  "observation": "The opening camera approaches from the Southbank. These measurements start at full exposure after the initial fade and stop at the first cut.",
+  "end_post": "Project 61 points along the near end post at the north end of the Main Street Bridge. For each, look at a 5 by 5 pixel window. Find the largest blue channel value above the brighter of red and green. Count the windows below 28 in the 8-bit decoded frame. This checks that blue is visible along the diagonal. It cannot verify engineering connections.",
+  "gables": "In each projected sign, average BT.709 luma over the width of the shorter line. Compare the least bright row in the gap between the two words with the dimmer of the two word peaks. Record the brightness difference on a 0 to 255 scale. West is American Grill. East is Sushi Koja. This measures separation. The small description strip falls outside this check."
+}

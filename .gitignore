@@ -1,0 +1,23 @@
+# Local renders, repair files and working caches
+/work/
+/renders/
+/Cast/
+/Publishing/
+/studies/
+*.blend
+*.blend[0-9]*
+*.glb
+*.mov
+*.mp4
+*.tmp
+*.log
+*.py[cod]
+__pycache__/
+.DS_Store
+Thumbs.db
+.venv/
+.vscode/
+.idea/
+.env
+/Study/
+!/Examples/The Landing - Table model.blend

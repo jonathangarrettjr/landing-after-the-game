@@ -1,0 +1,305 @@
+{
+  "blender": "5.3.1",
+  "frame": 1804,
+  "bytes": 2118840910,
+  "scenes": 2,
+  "objects": 6701,
+  "types": {
+    "MESH": 5000,
+    "LIGHT": 1156,
+    "EMPTY": 192,
+    "FONT": 290,
+    "CAMERA": 37,
+    "ARMATURE": 26
+  },
+  "materials": 1414,
+  "collections": 29,
+  "modifiers": {
+    "ARRAY": 297,
+    "BEVEL": 1258,
+    "SUBSURF": 5,
+    "NODES": 1465,
+    "ARMATURE": 27,
+    "SMOOTH": 15,
+    "DISPLACE": 110,
+    "HOOK": 738
+  },
+  "actions": 2225,
+  "roles": {
+    "guitar": 1,
+    "bass": 1,
+    "vocal": 1,
+    "keys": 1,
+    "drums": 1,
+    "drink": 183,
+    "watch": 206,
+    "clap": 39,
+    "dance": 83,
+    "phone": 127,
+    "cheer": 130,
+    "chat": 226,
+    "transit": 36,
+    "lean": 41,
+    "sit": 45
+  },
+  "actors": 1121,
+  "rigged_people": 26,
+  "cast": {
+    "faces": {
+      "Concert": 5,
+      "Gallery": 724,
+      "Portrait": 392
+    },
+    "linked_portrait_objects": 724,
+    "linked_portrait_meshes": 131,
+    "mapped_skin_reference": 191,
+    "anatomical_arms_on_actors": 566,
+    "hand_contacts_on_actors": 448,
+    "joint_count": 390,
+    "hats": 276,
+    "earring_pairs": 138
+  },
+  "active_lights": 1156,
+  "unique_meshes": 1731,
+  "linked_meshes": 227,
+  "unique_mesh_data": {
+    "vertices": 12730346,
+    "edges": 22509333,
+    "faces": 10576124,
+    "triangles": 21596144,
+    "vertices_without_faces": 9878
+  },
+  "objects_before_modifiers": {
+    "vertices": 22895620,
+    "edges": 37161610,
+    "faces": 16463190,
+    "triangles": 34084140
+  },
+  "evaluated_frame": {
+    "vertices": 29350452,
+    "edges": 49704871,
+    "faces": 22537973,
+    "triangles": 45706460
+  },
+  "shape_key_data": {
+    "meshes": 1131,
+    "shape_keys": 19482,
+    "key_vertices": 176457055
+  },
+  "deformed_mesh_data": {
+    "vertices": 9003334,
+    "edges": 17009174,
+    "faces": 8233507,
+    "triangles": 16711717
+  },
+  "top_linked": [
+    [
+      "Cafe  |  chair",
+      399
+    ],
+    [
+      "Cafe  |  chair.001",
+      138
+    ],
+    [
+      "Cafe  |  stool",
+      130
+    ],
+    [
+      "Parked  |  6",
+      98
+    ],
+    [
+      "Parked  |  4",
+      95
+    ],
+    [
+      "Parked  |  2",
+      91
+    ],
+    [
+      "Parked  |  8",
+      89
+    ],
+    [
+      "Canary palm • crown (2, False)",
+      83
+    ],
+    [
+      "Rail  |  baluster.002",
+      80
+    ],
+    [
+      "Canary palm • crown (1, False)",
+      77
+    ],
+    [
+      "Southern live oak • 0.001",
+      63
+    ],
+    [
+      "Canary palm • crown (0, False)",
+      58
+    ]
+  ],
+  "by_collection": {
+    "01   •   St Johns and docks": {
+      "vertices": 58430,
+      "edges": 92772,
+      "faces": 44914,
+      "triangles": 95716
+    },
+    "02   •   Orange roofs and clerestories": {
+      "vertices": 34768,
+      "edges": 53100,
+      "faces": 24850,
+      "triangles": 55876
+    },
+    "02b  •   Service facades and trim": {
+      "vertices": 12064,
+      "edges": 18096,
+      "faces": 8696,
+      "triangles": 18800
+    },
+    "03   •   River pavilions": {
+      "vertices": 220457,
+      "edges": 353843,
+      "faces": 161372,
+      "triangles": 382508
+    },
+    "04   •   Courtyard and galleries": {
+      "vertices": 178692,
+      "edges": 265312,
+      "faces": 111629,
+      "triangles": 265544
+    },
+    "05   •   Independent Drive": {
+      "vertices": 194162,
+      "edges": 247960,
+      "faces": 94720,
+      "triangles": 183850
+    },
+    "06   •   Atrium and escalators": {
+      "vertices": 208512,
+      "edges": 314616,
+      "faces": 141660,
+      "triangles": 286672
+    },
+    "07   •   Food hall": {
+      "vertices": 161954,
+      "edges": 242414,
+      "faces": 107623,
+      "triangles": 248926
+    },
+    "08   •   Sleiman stage and band": {
+      "vertices": 612861,
+      "edges": 997532,
+      "faces": 438217,
+      "triangles": 943305
+    },
+    "09   •   Saturday crowd": {
+      "vertices": 9230772,
+      "edges": 17735178,
+      "faces": 8664326,
+      "triangles": 17587078
+    },
+    "09b  •   Street / atrium / food hall • fans": {
+      "vertices": 1506850,
+      "edges": 2861204,
+      "faces": 1386857,
+      "triangles": 2813366
+    },
+    "10   •   Riverwalk and palms": {
+      "vertices": 1002536,
+      "edges": 1363184,
+      "faces": 486511,
+      "triangles": 952232
+    },
+    "10a  •   Georgia vs Florida weekend": {
+      "vertices": 318652,
+      "edges": 608526,
+      "faces": 296614,
+      "triangles": 608092
+    },
+    "10b  •   On the stairs and in the food hall": {
+      "vertices": 488366,
+      "edges": 940015,
+      "faces": 460962,
+      "triangles": 937144
+    },
+    "10c  •   West promenade": {
+      "vertices": 504792,
+      "edges": 969015,
+      "faces": 474495,
+      "triangles": 965254
+    },
+    "11   •   Marina": {
+      "vertices": 139669,
+      "edges": 250322,
+      "faces": 118994,
+      "triangles": 246705
+    },
+    "15   •   Main Street Bridge": {
+      "vertices": 118242,
+      "edges": 178598,
+      "faces": 83026,
+      "triangles": 190184
+    },
+    "16   •   Laura / Bay skyline": {
+      "vertices": 386366,
+      "edges": 405488,
+      "faces": 115546,
+      "triangles": 231048
+    },
+    "17   •   Southbank and promenade": {
+      "vertices": 143584,
+      "edges": 155292,
+      "faces": 46770,
+      "triangles": 91188
+    },
+    "18   •   Streets and ramps": {
+      "vertices": 255943,
+      "edges": 462041,
+      "faces": 225328,
+      "triangles": 473402
+    },
+    "19   •   Downtown trees": {
+      "vertices": 6113500,
+      "edges": 7068784,
+      "faces": 2251872,
+      "triangles": 4797334
+    },
+    "20   •   Traffic": {
+      "vertices": 741012,
+      "edges": 1180158,
+      "faces": 530086,
+      "triangles": 1300144
+    },
+    "20b  •   Downtown lights": {
+      "vertices": 175960,
+      "edges": 267070,
+      "faces": 124540,
+      "triangles": 275004
+    },
+    "16a  •  Water Street and the west riverfront": {
+      "vertices": 87476,
+      "edges": 131090,
+      "faces": 63582,
+      "triangles": 134768
+    }
+  },
+  "file_meshes": 1759,
+  "file_mesh_data": {
+    "vertices": 12777302,
+    "edges": 22603168,
+    "faces": 10623031,
+    "triangles": 21689608
+  },
+  "indirect_meshes": 28,
+  "indirect_mesh_data": {
+    "vertices": 46956,
+    "edges": 93835,
+    "faces": 46907,
+    "triangles": 93464
+  }
+}

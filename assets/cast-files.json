@@ -1,0 +1,235 @@
+{
+  "description": "Textures and geometry for the cast. See Sources.md for credits.",
+  "files": [
+    {
+      "path": "cloth/Bluejeans.png",
+      "size": 7612950,
+      "sha256": "0240ad97e5287304401ec0fc3bcb3e9d9499c2edfda42aa6968799370df29085"
+    },
+    {
+      "path": "cloth/FL.png",
+      "size": 17310434,
+      "sha256": "885c36682be6b2ee4ee169330048a27875a467afad589369b58cc7532243484b"
+    },
+    {
+      "path": "cloth/GA.png",
+      "size": 17337763,
+      "sha256": "aff18ccd9c6af18afa76b61b9925c897efaf3d5df3ed0cb885b65f27eda09a5c"
+    },
+    {
+      "path": "cloth/Sewn.png",
+      "size": 210536,
+      "sha256": "fe4b73960d969d8fc44d152a678a69ef7d281b5020dbb55469f5deb2ea60593d"
+    },
+    {
+      "path": "cloth/index.json",
+      "size": 312,
+      "sha256": "0d2ee16aefb40a3a500259c228c93b24bf15507c888c7af3d1f0af4c66ca9a7d"
+    },
+    {
+      "path": "Heads.npz",
+      "size": 425826,
+      "sha256": "86cc191a303e393d9b196a0a439f287b3a71abf37f0bc67c729ba2ae6ec60cca"
+    },
+    {
+      "path": "portraits/arm-f1.jpg",
+      "size": 75350,
+      "sha256": "66a8bf87d447fc277f9dbf513267bbf3d30be87b467a64f76158fb88e93e73b5"
+    },
+    {
+      "path": "portraits/arm-f2.jpg",
+      "size": 82567,
+      "sha256": "7bbd1f19f0743de6fb22642ce689ee7b2101c86a1b48b7a9d0836dfdf1c8a1c9"
+    },
+    {
+      "path": "portraits/arm-m1.jpg",
+      "size": 81039,
+      "sha256": "309ef98514bcb35c21339cfba2c89765c0344d2ec000e59a2b5f509b35bbe1d9"
+    },
+    {
+      "path": "portraits/arm-m2.jpg",
+      "size": 77352,
+      "sha256": "7be3e33960605b3876fe7757484e4b32ea0a6dcb1739411edbd1d4f32221c130"
+    },
+    {
+      "path": "portraits/arms.json",
+      "size": 206,
+      "sha256": "e85756e02f082b278cd3062002fefdd18b77eb29f4df17f1b451483be6cc53db"
+    },
+    {
+      "path": "portraits/colors.json",
+      "size": 3331,
+      "sha256": "be123666404fa99412366c840a4dbfc599805d8a0f6cc8ef6f4aa8a9846581b3"
+    },
+    {
+      "path": "portraits/dermis.npz",
+      "size": 60569,
+      "sha256": "2e354d24bf0255da284af6aac25d1089607c78b2bd86a855c7eecea46799efc1"
+    },
+    {
+      "path": "portraits/detail.json",
+      "size": 2529,
+      "sha256": "79169591a54a64b7ebfd015a3dad9c89ffe5ec8f564ce11774ddc03d2a06da31"
+    },
+    {
+      "path": "portraits/f1.jpg",
+      "size": 756624,
+      "sha256": "fa6709137848a054af5105505f6092e40fa2a00cbfd78b6d236ef1c1768dbee8"
+    },
+    {
+      "path": "portraits/f2.jpg",
+      "size": 537775,
+      "sha256": "0daec5187d435ee2c4476d41a02351c311a084d272ab210dec1a557c0d385283"
+    },
+    {
+      "path": "portraits/f3.jpg",
+      "size": 649493,
+      "sha256": "5d69abcc182b88542f9575052bddb6447f4cfe94d88c7953dfb2b894850a7443"
+    },
+    {
+      "path": "portraits/f4.jpg",
+      "size": 668608,
+      "sha256": "cebb5db6e4c686f9ba5a9b3939435e41c4c57abf6a1abc98e99ea2b0df3e049e"
+    },
+    {
+      "path": "portraits/f5.jpg",
+      "size": 490567,
+      "sha256": "a59958a79c042585d860086781e915779d913b9117ea7d71070eb498b87d4f62"
+    },
+    {
+      "path": "portraits/f6.jpg",
+      "size": 624163,
+      "sha256": "e3b10bcec5a88e54fa6ad58d524c30f5daca3282c4054607ed3dae3988b9d9fc"
+    },
+    {
+      "path": "portraits/grip.npz",
+      "size": 146347,
+      "sha256": "3e8b00b2597fbdff94954a8d8b3f7a5ffe683369dddb08a17371b4e1ba20c66f"
+    },
+    {
+      "path": "portraits/Iris0.png",
+      "size": 497962,
+      "sha256": "088ba00d360fe214a3e8b4b3077fbdc468318bd530b2d1e2c04b227416ca0380"
+    },
+    {
+      "path": "portraits/Iris1.png",
+      "size": 500948,
+      "sha256": "2eb373350c36d0672d6697437e3469f30722e43d057316f36b777e29ec2ee4cd"
+    },
+    {
+      "path": "portraits/Iris2.png",
+      "size": 508272,
+      "sha256": "277ca5b4dd3b80e3846ef8d0efc9846d07e8f114fbf61bb2e9550551c734a070"
+    },
+    {
+      "path": "portraits/Iris3.png",
+      "size": 476663,
+      "sha256": "c6b3c97f5da28da17a89a1ad9fe47eb8ce3b35d8179d6e1c563089eafe62ade6"
+    },
+    {
+      "path": "portraits/knuckles.npz",
+      "size": 491429,
+      "sha256": "54376c31ab62c95d1d09fc71705c00ab045958ad6c8e671e55b6ca416e49fb02"
+    },
+    {
+      "path": "portraits/m1.jpg",
+      "size": 603181,
+      "sha256": "8f48e5de38a1d78aed5e692df34a9bbfbe3aa76aa5a710e3981ad2bef6261032"
+    },
+    {
+      "path": "portraits/m1b.jpg",
+      "size": 729572,
+      "sha256": "dc0bfab98dc74f4680a8725556daf220eb671d3949471d12bebbaa0bdd8a10b0"
+    },
+    {
+      "path": "portraits/m2.jpg",
+      "size": 415043,
+      "sha256": "7a875ae85de099e7b7ab8c8c67ed6a7c42eb703a9c5b630feb9d4e1eddd466d7"
+    },
+    {
+      "path": "portraits/m2b.jpg",
+      "size": 478736,
+      "sha256": "a41874f062575d02cab341089da95df63ff79004d75fd05c34234b3e612ed6bf"
+    },
+    {
+      "path": "portraits/m3.jpg",
+      "size": 570260,
+      "sha256": "cfc56bdc77fd57d00f34bcec2313e58273ad637841d5b9c5b62c35674c7fd1a8"
+    },
+    {
+      "path": "portraits/m3b.jpg",
+      "size": 688166,
+      "sha256": "bf0d4be6858e1a5277b52a373d786d1da7688265538aa988a2e1fd928f146abc"
+    },
+    {
+      "path": "portraits/m4.jpg",
+      "size": 600069,
+      "sha256": "100e2ec30b506457994945b8e21f7f36a6994b76dc5d91680168dd7fef60b6c1"
+    },
+    {
+      "path": "portraits/m4b.jpg",
+      "size": 725076,
+      "sha256": "4400618af70c84cd70065df6d1ee08d730083d8ed9c791690fd176c8896c7a83"
+    },
+    {
+      "path": "portraits/m5.jpg",
+      "size": 449479,
+      "sha256": "df4d0f88930622292c91a79fadb270b8caab7d2cadb6b6616dd66e2bc54b24d9"
+    },
+    {
+      "path": "portraits/m5b.jpg",
+      "size": 529854,
+      "sha256": "f4217664a9b2ff5dc8dc1815bf59a517fc4b3856f603b487bcf816beeecf064c"
+    },
+    {
+      "path": "portraits/m6.jpg",
+      "size": 570895,
+      "sha256": "84d3b0657ab1aea9f5d6b7eabfd2a0b303af39f50c85de0b16683db67ef12b49"
+    },
+    {
+      "path": "portraits/m6b.jpg",
+      "size": 688993,
+      "sha256": "86fe454ec168423d297dde8b0bf2113b4bf25587557971547b07946efc60d768"
+    },
+    {
+      "path": "portraits/Northbank_A.png",
+      "size": 2452165,
+      "sha256": "bd2ad57b5bc20db2f28b60cce17d98607c5ac04920d9f34f485d8e73be4f48d3"
+    },
+    {
+      "path": "portraits/Northbank_B.png",
+      "size": 2541056,
+      "sha256": "afc8d215451d9eca1d9e21e138b30cbb8186a83534ac6191c13a15f40b1e85bf"
+    },
+    {
+      "path": "portraits/Northbank_C.png",
+      "size": 2428060,
+      "sha256": "d22de56adfdf8715d46a486d8e0d7b60fbdbb1908b5a2c153fa6f71bf4a117a1"
+    },
+    {
+      "path": "portraits/Northbank_D.png",
+      "size": 2429235,
+      "sha256": "acf1e9eff0b4f7e22e5e4cdd308a5dc9b1eb2ad02690eb2407c73fdbb2492884"
+    },
+    {
+      "path": "portraits/Northbank_E.png",
+      "size": 2346490,
+      "sha256": "326a378f81c33fed441ea7a69f8f6cf2f8e8470cec95e76e486e11ac22881b46"
+    },
+    {
+      "path": "portraits/Northbank_F.png",
+      "size": 2383097,
+      "sha256": "2b6c3de996ffa4eb72cf23b0fc6e22b70bd5ba6ee21b63224d209a7a79a52bb8"
+    },
+    {
+      "path": "portraits/Northbank_G.png",
+      "size": 2446613,
+      "sha256": "d75b9bf077fbc634272e8d5817eb8dbd28d7959d90b82c24b26b6f6d7b924ae2"
+    },
+    {
+      "path": "portraits/Portrait prompts.md",
+      "size": 18810,
+      "sha256": "1c2305e90d2f0caebc3714f85ae48fd6111e102390ff5b3dc6dbc8016c665a6f"
+    }
+  ]
+}

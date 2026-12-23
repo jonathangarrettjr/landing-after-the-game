@@ -1,0 +1,455 @@
+{
+  "test": "Arm centres and elbow folds",
+  "people": 1121,
+  "arms": 2242,
+  "arm_samples": 777280,
+  "subdivisions": 4,
+  "fps": 24,
+  "source_master_sha256": "f22243f127a594ced12459dd482be01b6e0c8753ecfb86139be3bf901ec35a6f",
+  "method": "Follow ten cross sections of each posed arm. Stop short of the rounded elbow on each side when fitting the straight portions. Record perpendicular offsets in mm at a reference height of 1.78 m. The maximum for each arm contributes one value to each distribution. The CSV gives the frame at that extremum. Joint turn is the change of direction from the upper arm to the forearm.",
+  "limits": "One repeating body cycle per person. The drum pedal has a separate score and separate tests. These measurements use surfaces, including clothing. They cannot tell how straight a bone is. The triangle test looks for non-neighbouring faces crossing in the sampled elbow region. It excludes decorative strands and the finishing pass on the playing hands. Other surfaces and times between samples can still overlap.",
+  "all_arms": {
+    "arms": 2242,
+    "poses": 777280,
+    "straight_upper_mm": {
+      "median": 3.201,
+      "p95": 7.195,
+      "largest": 13.92,
+      "inspect": "Fan 1120 L",
+      "frame": 51.25
+    },
+    "straight_lower_mm": {
+      "median": 4.243,
+      "p95": 8.497,
+      "largest": 15.854,
+      "inspect": "Fan 0624 L",
+      "frame": 13.25
+    }
+  },
+  "by_cut": {
+    "short": {
+      "arms": 1604,
+      "poses": 549720,
+      "straight_upper_mm": {
+        "median": 3.281,
+        "p95": 7.224,
+        "largest": 11.049,
+        "inspect": "Fan 1106 L",
+        "frame": 5.75
+      },
+      "straight_lower_mm": {
+        "median": 4.17,
+        "p95": 8.344,
+        "largest": 12.135,
+        "inspect": "Fan 0153 R",
+        "frame": 4.5
+      }
+    },
+    "vest": {
+      "arms": 210,
+      "poses": 74600,
+      "straight_upper_mm": {
+        "median": 2.29,
+        "p95": 4.189,
+        "largest": 4.944,
+        "inspect": "Fan 0391 R",
+        "frame": 23.25
+      },
+      "straight_lower_mm": {
+        "median": 4.443,
+        "p95": 8.973,
+        "largest": 10.474,
+        "inspect": "Fan 0013 R",
+        "frame": 29.75
+      }
+    },
+    "long": {
+      "arms": 428,
+      "poses": 152960,
+      "straight_upper_mm": {
+        "median": 3.571,
+        "p95": 7.435,
+        "largest": 13.92,
+        "inspect": "Fan 1120 L",
+        "frame": 51.25
+      },
+      "straight_lower_mm": {
+        "median": 4.308,
+        "p95": 9.242,
+        "largest": 15.854,
+        "inspect": "Fan 0624 L",
+        "frame": 13.25
+      }
+    }
+  },
+  "by_action": {
+    "bass": {
+      "arms": 2,
+      "poses": 5376,
+      "straight_upper_mm": {
+        "median": 5.063,
+        "p95": 5.519,
+        "largest": 5.57,
+        "inspect": "Band bass L",
+        "frame": 373.0
+      },
+      "straight_lower_mm": {
+        "median": 3.183,
+        "p95": 3.233,
+        "largest": 3.238,
+        "inspect": "Band bass L",
+        "frame": 60.5
+      }
+    },
+    "chat": {
+      "arms": 452,
+      "poses": 155808,
+      "straight_upper_mm": {
+        "median": 2.687,
+        "p95": 6.038,
+        "largest": 11.049,
+        "inspect": "Fan 1106 L",
+        "frame": 5.75
+      },
+      "straight_lower_mm": {
+        "median": 4.607,
+        "p95": 9.025,
+        "largest": 14.93,
+        "inspect": "Fan 0365 R",
+        "frame": 22.5
+      }
+    },
+    "cheer": {
+      "arms": 260,
+      "poses": 50216,
+      "straight_upper_mm": {
+        "median": 5.425,
+        "p95": 7.283,
+        "largest": 8.043,
+        "inspect": "Fan 0563 L",
+        "frame": 39.5
+      },
+      "straight_lower_mm": {
+        "median": 1.215,
+        "p95": 8.601,
+        "largest": 12.135,
+        "inspect": "Fan 0153 R",
+        "frame": 4.5
+      }
+    },
+    "clap": {
+      "arms": 78,
+      "poses": 14976,
+      "straight_upper_mm": {
+        "median": 4.031,
+        "p95": 6.019,
+        "largest": 7.689,
+        "inspect": "Fan 0340 L",
+        "frame": 35.25
+      },
+      "straight_lower_mm": {
+        "median": 4.069,
+        "p95": 7.198,
+        "largest": 8.187,
+        "inspect": "Fan 0307 L",
+        "frame": 5.0
+      }
+    },
+    "dance": {
+      "arms": 166,
+      "poses": 32176,
+      "straight_upper_mm": {
+        "median": 4.302,
+        "p95": 7.075,
+        "largest": 8.963,
+        "inspect": "Fan 0514 L",
+        "frame": 31.25
+      },
+      "straight_lower_mm": {
+        "median": 2.382,
+        "p95": 8.93,
+        "largest": 15.854,
+        "inspect": "Fan 0624 L",
+        "frame": 13.25
+      }
+    },
+    "drink": {
+      "arms": 366,
+      "poses": 151872,
+      "straight_upper_mm": {
+        "median": 4.162,
+        "p95": 7.676,
+        "largest": 8.714,
+        "inspect": "Fan 0347 R",
+        "frame": 62.0
+      },
+      "straight_lower_mm": {
+        "median": 4.868,
+        "p95": 7.645,
+        "largest": 12.786,
+        "inspect": "Fan 0581 R",
+        "frame": 1.0
+      }
+    },
+    "drums": {
+      "arms": 2,
+      "poses": 768,
+      "straight_upper_mm": {
+        "median": 7.231,
+        "p95": 9.371,
+        "largest": 9.609,
+        "inspect": "Band drums R",
+        "frame": 75.5
+      },
+      "straight_lower_mm": {
+        "median": 5.828,
+        "p95": 5.88,
+        "largest": 5.885,
+        "inspect": "Band drums L",
+        "frame": 82.25
+      }
+    },
+    "guitar": {
+      "arms": 2,
+      "poses": 5376,
+      "straight_upper_mm": {
+        "median": 6.943,
+        "p95": 7.688,
+        "largest": 7.771,
+        "inspect": "Band guitar R",
+        "frame": 629.0
+      },
+      "straight_lower_mm": {
+        "median": 6.871,
+        "p95": 8.141,
+        "largest": 8.282,
+        "inspect": "Band guitar R",
+        "frame": 224.0
+      }
+    },
+    "keys": {
+      "arms": 2,
+      "poses": 384,
+      "straight_upper_mm": {
+        "median": 13.222,
+        "p95": 13.411,
+        "largest": 13.432,
+        "inspect": "Band keys R",
+        "frame": 35.5
+      },
+      "straight_lower_mm": {
+        "median": 7.025,
+        "p95": 9.576,
+        "largest": 9.859,
+        "inspect": "Band keys L",
+        "frame": 9.5
+      }
+    },
+    "lean": {
+      "arms": 82,
+      "poses": 34232,
+      "straight_upper_mm": {
+        "median": 4.158,
+        "p95": 5.032,
+        "largest": 6.329,
+        "inspect": "Fan 0868 L",
+        "frame": 60.0
+      },
+      "straight_lower_mm": {
+        "median": 1.589,
+        "p95": 2.56,
+        "largest": 3.849,
+        "inspect": "Fan 0868 L",
+        "frame": 116.5
+      }
+    },
+    "phone": {
+      "arms": 254,
+      "poses": 107680,
+      "straight_upper_mm": {
+        "median": 3.172,
+        "p95": 7.689,
+        "largest": 8.721,
+        "inspect": "Fan 0572 R",
+        "frame": 100.5
+      },
+      "straight_lower_mm": {
+        "median": 4.24,
+        "p95": 6.336,
+        "largest": 9.597,
+        "inspect": "Fan 0151 L",
+        "frame": 56.25
+      }
+    },
+    "sit": {
+      "arms": 90,
+      "poses": 36464,
+      "straight_upper_mm": {
+        "median": 4.169,
+        "p95": 8.448,
+        "largest": 13.92,
+        "inspect": "Fan 1120 L",
+        "frame": 51.25
+      },
+      "straight_lower_mm": {
+        "median": 6.689,
+        "p95": 11.05,
+        "largest": 14.47,
+        "inspect": "Fan 1071 L",
+        "frame": 45.75
+      }
+    },
+    "transit": {
+      "arms": 72,
+      "poses": 12032,
+      "straight_upper_mm": {
+        "median": 3.373,
+        "p95": 6.406,
+        "largest": 7.022,
+        "inspect": "Fan 0607 L",
+        "frame": 23.5
+      },
+      "straight_lower_mm": {
+        "median": 3.067,
+        "p95": 4.496,
+        "largest": 4.608,
+        "inspect": "Fan 0983 R",
+        "frame": 19.75
+      }
+    },
+    "vocal": {
+      "arms": 2,
+      "poses": 1536,
+      "straight_upper_mm": {
+        "median": 8.757,
+        "p95": 8.779,
+        "largest": 8.781,
+        "inspect": "Band vocal L",
+        "frame": 168.0
+      },
+      "straight_lower_mm": {
+        "median": 3.519,
+        "p95": 4.267,
+        "largest": 4.35,
+        "inspect": "Band vocal L",
+        "frame": 91.0
+      }
+    },
+    "watch": {
+      "arms": 412,
+      "poses": 168384,
+      "straight_upper_mm": {
+        "median": 1.621,
+        "p95": 2.543,
+        "largest": 4.58,
+        "inspect": "Fan 0620 L",
+        "frame": 71.0
+      },
+      "straight_lower_mm": {
+        "median": 5.217,
+        "p95": 8.926,
+        "largest": 11.777,
+        "inspect": "Fan 0300 R",
+        "frame": 14.25
+      }
+    }
+  },
+  "sampled_bends_with_crossings": 0,
+  "speaker": {
+    "subject": "Fan 1027, right arm",
+    "measurement": "For this comparison only, include the elbow centre and measure to the line from shoulder to elbow. The first pass uses whole frames. The second also checks three fractions in each frame.",
+    "before": {
+      "samples": 87,
+      "upper_max_mm": 54.9528,
+      "cuff_max_mm": 54.9528
+    },
+    "after": {
+      "samples": 348,
+      "upper_max_mm": 1.7224,
+      "cuff_max_mm": 0.0019
+    }
+  },
+  "boardwalk": {
+    "method": "Compare each animated head to the same pose with the additional turn disabled. Estimate the rigid transform from the cheeks and measure the residual over the tracked vertices and fixed parts.",
+    "turns": {
+      "863": {
+        "samples": 312,
+        "points": 6158,
+        "max_deviation_mm": 0.000172,
+        "first_peak": 76.5,
+        "fixed_mm": 0.0,
+        "peak_rotation_deg": 11.921,
+        "max_degrees_per_frame": 1.876
+      },
+      "862": {
+        "samples": 312,
+        "points": 5691,
+        "max_deviation_mm": 0.000157,
+        "first_peak": 61.0,
+        "fixed_mm": 0.0,
+        "peak_rotation_deg": 12.163,
+        "max_degrees_per_frame": 2.381
+      },
+      "861": {
+        "samples": 300,
+        "points": 14675,
+        "max_deviation_mm": 0.000158,
+        "first_peak": 74.75,
+        "fixed_mm": 2.2e-05,
+        "peak_rotation_deg": 39.731,
+        "max_degrees_per_frame": 4.307
+      },
+      "860": {
+        "samples": 300,
+        "points": 8025,
+        "max_deviation_mm": 0.000166,
+        "first_peak": 58.0,
+        "fixed_mm": 3e-05,
+        "peak_rotation_deg": 34.242,
+        "max_degrees_per_frame": 4.225
+      },
+      "609": {
+        "samples": 288,
+        "points": 13023,
+        "max_deviation_mm": 0.000189,
+        "first_peak": 60.5,
+        "fixed_mm": 0.0,
+        "peak_rotation_deg": 24.534,
+        "max_degrees_per_frame": 3.394
+      },
+      "607": {
+        "samples": 312,
+        "points": 5719,
+        "max_deviation_mm": 0.000179,
+        "first_peak": 15.75,
+        "fixed_mm": 0.0,
+        "peak_rotation_deg": 16.616,
+        "max_degrees_per_frame": 2.554
+      }
+    }
+  },
+  "heel_rises": {
+    "people": 52,
+    "poses": 10076,
+    "toe_motion_mm": 6.7e-05,
+    "highest_outsole_min_mm": 1.4625,
+    "lowest_outsole_min_mm": 1.1605,
+    "peak_heel_height_mm": [
+      27.321,
+      35.516,
+      45.712
+    ],
+    "sock_checks": 10832,
+    "explanation": "The position of the tip of each shoe is held relative to its local ground. Measure the lowest tread vertex against that plane, then the heel above that height. Peak heel height gives the lowest, median and highest of the individual peaks."
+  },
+  "fitting_counts": {
+    "seated": 45,
+    "lowered": 667,
+    "arms": 904,
+    "responses": 223,
+    "walkers": 6,
+    "underarms": 496,
+    "heel_rises": 52,
+    "side_fittings": 4
+  }
+}

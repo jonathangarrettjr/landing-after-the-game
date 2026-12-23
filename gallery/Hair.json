@@ -1,0 +1,246 @@
+{
+  "scope": "One full motion period at four samples per frame, in the space of each person. The initial fitting and the later checks are separate.",
+  "surfaces": "For the crowd, compare triangles belonging to moving hair with those belonging to the same person’s coat, layers, harness, bag, arms and fingers. The stage test also includes the accessories selection and repeats with the finishing modifiers on.",
+  "limits": "The method looks for crossing triangles. It does not establish a natural hairstyle or test the outline against the light. It excludes intentional internal contacts among strands, the scalp and separate props. It cannot rule out contact between samples.",
+  "crowd": {
+    "people": 1116,
+    "poses": 381920,
+    "intersections": 0,
+    "groups": {
+      "Portrait": {
+        "pony": {
+          "people": 32,
+          "poses": 9972,
+          "in_cap": 5,
+          "reshaped": 0,
+          "short_crop": 0
+        },
+        "fade": {
+          "people": 106,
+          "poses": 36196,
+          "in_cap": 78,
+          "reshaped": 0,
+          "short_crop": 28
+        },
+        "crop": {
+          "people": 53,
+          "poses": 17600,
+          "in_cap": 0,
+          "reshaped": 0,
+          "short_crop": 52
+        },
+        "curl": {
+          "people": 50,
+          "poses": 15504,
+          "in_cap": 0,
+          "reshaped": 0,
+          "short_crop": 0
+        },
+        "long": {
+          "people": 23,
+          "poses": 6996,
+          "in_cap": 3,
+          "reshaped": 0,
+          "short_crop": 0
+        },
+        "swept": {
+          "people": 31,
+          "poses": 11152,
+          "in_cap": 0,
+          "reshaped": 0,
+          "short_crop": 31
+        },
+        "bun": {
+          "people": 37,
+          "poses": 11856,
+          "in_cap": 10,
+          "reshaped": 0,
+          "short_crop": 0
+        },
+        "bob": {
+          "people": 33,
+          "poses": 11964,
+          "in_cap": 7,
+          "reshaped": 0,
+          "short_crop": 0
+        },
+        "waves": {
+          "people": 27,
+          "poses": 8424,
+          "in_cap": 5,
+          "reshaped": 0,
+          "short_crop": 0
+        }
+      },
+      "Gallery": {
+        "fade": {
+          "people": 202,
+          "poses": 70256,
+          "in_cap": 118,
+          "reshaped": 0,
+          "short_crop": 84
+        },
+        "curl": {
+          "people": 84,
+          "poses": 28548,
+          "in_cap": 0,
+          "reshaped": 0,
+          "short_crop": 0
+        },
+        "crop": {
+          "people": 76,
+          "poses": 28444,
+          "in_cap": 0,
+          "reshaped": 0,
+          "short_crop": 76
+        },
+        "pony": {
+          "people": 52,
+          "poses": 17724,
+          "in_cap": 11,
+          "reshaped": 0,
+          "short_crop": 0
+        },
+        "bob": {
+          "people": 54,
+          "poses": 19188,
+          "in_cap": 11,
+          "reshaped": 54,
+          "short_crop": 0
+        },
+        "swept": {
+          "people": 66,
+          "poses": 21496,
+          "in_cap": 0,
+          "reshaped": 0,
+          "short_crop": 66
+        },
+        "waves": {
+          "people": 62,
+          "poses": 21884,
+          "in_cap": 7,
+          "reshaped": 62,
+          "short_crop": 0
+        },
+        "long": {
+          "people": 70,
+          "poses": 24900,
+          "in_cap": 10,
+          "reshaped": 70,
+          "short_crop": 0
+        },
+        "bun": {
+          "people": 58,
+          "poses": 19816,
+          "in_cap": 11,
+          "reshaped": 0,
+          "short_crop": 0
+        }
+      }
+    }
+  },
+  "short_hair": {
+    "people": 337,
+    "styles": {
+      "swept": 97,
+      "crop": 128,
+      "fade": 112
+    },
+    "head_controls": {
+      "Gallery": 226,
+      "Portrait": 111
+    },
+    "shape_keys": 4162,
+    "vertices": 280620,
+    "triangles": 541726,
+    "smallest_triangle_mm2": 0.67125,
+    "largest_key_residual_mm": 0.00012296,
+    "method": "The 226 Gallery cuts now share the head transform. The 111 Portrait cuts follow the keyed movement of the original head. Check every triangle for two opposite edge uses on the inside and one use on each outer edge. The hairline should be the only boundary. Measure changes from a rigid fit at each shape key in the local mesh before modifiers. Compare the non-hair vertices, UV coordinates and weight groups with the previous fitting.",
+    "limits": "The test describes the continuity of the hair and its bind pose. Skin and hair meet along the hairline. The largest residual is from the shape keys only. The quarter-frame checks above use the moving actor."
+  },
+  "head_join": {
+    "linked_heads": 724,
+    "samples": 252256,
+    "with_fitted_short_hair": 226,
+    "short_hair_samples": 78184,
+    "max_edge_delta_mm": 0.0008359,
+    "max_head_control_delta_mm": 0.0007213,
+    "method": "On each linked head, evaluate the two sides of the neck boundary at quarter frames. Also check the distance from the bind position of every point on the head control including the cap or new short haircut where present. This checks positions. Surface shading can still differ on either side of a seam."
+  },
+  "bags": {
+    "wearers": 70,
+    "refitted": 13,
+    "max_offset_from_pin_center_mm_at_reference_height": 0.1187,
+    "poses": 23688,
+    "intersections": 0,
+    "description": "Additional checks on the straps, their seams and the clasps. The crossbody straps on 13 people who lean to the music now follow the shoulders. The pin offset compares the centre of the strap end to the centre of the fastening at a common standing height of 1.78 m."
+  },
+  "stage": {
+    "people": 5,
+    "poses_per_pass": 1920,
+    "passes": 2,
+    "intersections": 0,
+    "players": {
+      "vocal": {
+        "style": "waves",
+        "reshaped": true,
+        "period": 192,
+        "raw": 768,
+        "smooth": 768
+      },
+      "keys": {
+        "style": "crop",
+        "reshaped": false,
+        "period": 48,
+        "raw": 192,
+        "smooth": 192
+      },
+      "guitar": {
+        "style": "swept",
+        "reshaped": false,
+        "period": 96,
+        "raw": 384,
+        "smooth": 384
+      },
+      "drums": {
+        "style": "tapered",
+        "reshaped": false,
+        "period": 96,
+        "raw": 384,
+        "smooth": 384
+      },
+      "bass": {
+        "style": "bob",
+        "reshaped": true,
+        "period": 48,
+        "raw": 192,
+        "smooth": 192
+      }
+    }
+  },
+  "skin": {
+    "method": "Check the material assigned to the skin region in the facial chart. The same topology occurs in multiple subjects. The face count includes the uses of shared meshes. The checks on the mouth leave the inner lining dark.",
+    "counts": {
+      "Concert": 5,
+      "skin_faces": 4717834,
+      "jaw_faces": 11210,
+      "Gallery": 724,
+      "Portrait": 392
+    },
+    "unique_meshes": 528,
+    "unintended": {},
+    "internal_faces": 124,
+    "jaw_ids": [
+      1109,
+      1112,
+      1454,
+      1533,
+      1534,
+      3283,
+      3286,
+      3626,
+      3703,
+      3704
+    ]
+  }
+}

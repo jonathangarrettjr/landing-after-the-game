@@ -1,0 +1,13 @@
+{
+  "frames": 3072,
+  "frame_seconds": 146490.4,
+  "batch_seconds": 148479.88,
+  "median_seconds": 47.7,
+  "mean_seconds": 48.33,
+  "p95_seconds": 66.81,
+  "machines": [
+    "NVIDIA GeForce RTX 3080"
+  ],
+  "repeated_records": 1236,
+  "batches": 85
+}
